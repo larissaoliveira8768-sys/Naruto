@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://gfavvbjjmi8d"]
 
-[ext_resource type="Texture2D" uid="uid://bj1s5u3lunbf2" path="res://personagens png/zabuza-parado.png" id="1_du4fo"]
+[ext_resource type="Texture2D" uid="uid://bj1s5u3lunbf2" path="res://imagens/personagens png/zabuza-parado.png" id="1_du4fo"]
 [ext_resource type="Script" uid="uid://dq0smliggd7mk" path="res://scripts/zabuza.gd" id="1_hkiyk"]
-[ext_resource type="Texture2D" uid="uid://d3tcf6c5hvopf" path="res://personagens png/zabuza-morte.png" id="2_y0wb6"]
+[ext_resource type="Texture2D" uid="uid://d3tcf6c5hvopf" path="res://imagens/personagens png/zabuza-morte.png" id="2_y0wb6"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_xrivr"]
 radius = 15.0

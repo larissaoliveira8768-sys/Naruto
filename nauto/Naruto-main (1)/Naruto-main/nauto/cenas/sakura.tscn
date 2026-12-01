@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://cofa1tv7gv5x4"]
 
 [ext_resource type="Script" uid="uid://y8ga0fjlwvv3" path="res://scripts/sakura.gd" id="1_5e7eh"]
-[ext_resource type="Texture2D" uid="uid://bd2vix6ngrtjb" path="res://personagens png/sakura-morte.png" id="2_4s57a"]
-[ext_resource type="Texture2D" uid="uid://darc4h3h1w3ex" path="res://personagens png/sakura-andando.png" id="2_073tj"]
-[ext_resource type="Texture2D" uid="uid://5mknuo0cmh1s" path="res://personagens png/sakura parada.png" id="3_4s57a"]
-[ext_resource type="Texture2D" uid="uid://b3x7jl3b6hjc2" path="res://personagens png/sakura-pulando.png" id="4_ov0b3"]
+[ext_resource type="Texture2D" uid="uid://bd2vix6ngrtjb" path="res://imagens/personagens png/sakura-morte.png" id="2_4s57a"]
+[ext_resource type="Texture2D" uid="uid://darc4h3h1w3ex" path="res://imagens/personagens png/sakura-andando.png" id="2_073tj"]
+[ext_resource type="Texture2D" uid="uid://5mknuo0cmh1s" path="res://imagens/personagens png/sakura parada.png" id="3_4s57a"]
+[ext_resource type="Texture2D" uid="uid://b3x7jl3b6hjc2" path="res://imagens/personagens png/sakura-pulando.png" id="4_ov0b3"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_es2mj"]
 radius = 15.0

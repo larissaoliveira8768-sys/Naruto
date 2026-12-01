@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dgbr1ixl1r5qa"]
+
+[ext_resource type="Texture2D" uid="uid://seja0onowcdg" path="res://imagens/plataformas/eplataforma (1)/03_galho.png" id="1_t6itj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_86ap7"]
+size = Vector2(185.5, 28)
+
+[node name="plataformas" type="StaticBody2D" unique_id=966791423]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=851144862]
+position = Vector2(97, 22.999996)
+scale = Vector2(1.9166666, 0.31770837)
+texture = ExtResource("1_t6itj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1357693430]
+position = Vector2(96.25, 19)
+shape = SubResource("RectangleShape2D_86ap7")

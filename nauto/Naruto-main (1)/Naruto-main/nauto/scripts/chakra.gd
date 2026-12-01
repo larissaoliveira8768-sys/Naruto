@@ -1,5 +1,5 @@
 
-extends CharacterBody2D
+extends Control
 
 var chakra: int = 0
 

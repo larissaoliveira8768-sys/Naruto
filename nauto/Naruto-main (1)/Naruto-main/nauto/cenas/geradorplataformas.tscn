@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bnugcxkjoifp8"]
+
+[ext_resource type="Script" uid="uid://dke4pp07rbbso" path="res://cenas/geradorplataformas.gd" id="1_jhvoj"]
+[ext_resource type="PackedScene" uid="uid://dgbr1ixl1r5qa" path="res://cenas/plataformas.tscn" id="2_f35dk"]
+
+[node name="geradorplataformas" type="Node2D" unique_id=939521468]
+script = ExtResource("1_jhvoj")
+
+[node name="plataformas" parent="." unique_id=966791423 instance=ExtResource("2_f35dk")]

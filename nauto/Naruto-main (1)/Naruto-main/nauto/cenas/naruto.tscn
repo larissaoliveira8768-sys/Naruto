@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://cytnluvc7x0il"]
 
 [ext_resource type="Script" uid="uid://biknq74lgo0k8" path="res://scripts/naruto.gd" id="1_7dyfw"]
-[ext_resource type="Texture2D" uid="uid://dfjg4p8lqn6u2" path="res://personagens png/naruto-andando.png" id="2_7dyfw"]
-[ext_resource type="Texture2D" uid="uid://c02c0ltamv0r0" path="res://personagens png/naruto-parado.png" id="3_lnn6r"]
-[ext_resource type="Texture2D" uid="uid://p52gcp7wilfl" path="res://personagens png/naruto-pulo.png" id="4_irqmu"]
-[ext_resource type="Texture2D" uid="uid://d34b3mqkid5ia" path="res://personagens png/naruto_morte.png" id="4_lnn6r"]
+[ext_resource type="Texture2D" uid="uid://dfjg4p8lqn6u2" path="res://imagens/personagens png/naruto-andando.png" id="2_7dyfw"]
+[ext_resource type="Texture2D" uid="uid://c02c0ltamv0r0" path="res://imagens/personagens png/naruto-parado.png" id="3_lnn6r"]
+[ext_resource type="Texture2D" uid="uid://p52gcp7wilfl" path="res://imagens/personagens png/naruto-pulo.png" id="4_irqmu"]
+[ext_resource type="Texture2D" uid="uid://d34b3mqkid5ia" path="res://imagens/personagens png/naruto_morte.png" id="4_lnn6r"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_7t0ai"]
 radius = 18.0
@@ -162,7 +162,7 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xrivr"]
 size = Vector2(20, 69)
 
-[node name="Naruto" type="CharacterBody2D" unique_id=1241212384]
+[node name="Naruto" type="CharacterBody2D" unique_id=1241212384 groups=["morte"]]
 collision_layer = 2
 script = ExtResource("1_7dyfw")
 
