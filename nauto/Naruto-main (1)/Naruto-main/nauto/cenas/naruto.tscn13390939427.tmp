@@ -1,0 +1,145 @@
+[gd_scene format=3 uid="uid://cytnluvc7x0il"]
+
+[ext_resource type="Script" uid="uid://biknq74lgo0k8" path="res://scripts/naruto.gd" id="1_7dyfw"]
+[ext_resource type="Texture2D" uid="uid://dfjg4p8lqn6u2" path="res://personagens png/naruto-andando.png" id="2_7dyfw"]
+[ext_resource type="Texture2D" uid="uid://c02c0ltamv0r0" path="res://personagens png/naruto-parado.png" id="3_lnn6r"]
+[ext_resource type="Texture2D" uid="uid://p52gcp7wilfl" path="res://personagens png/naruto-pulo.png" id="4_irqmu"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_7t0ai"]
+radius = 18.0
+height = 82.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i48dj"]
+atlas = ExtResource("3_lnn6r")
+region = Rect2(0, 0, 46, 77)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_woast"]
+atlas = ExtResource("3_lnn6r")
+region = Rect2(48, 0, 38, 77)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0im8o"]
+atlas = ExtResource("3_lnn6r")
+region = Rect2(93, 0, 39, 77)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x0yps"]
+atlas = ExtResource("3_lnn6r")
+region = Rect2(137, 0, 39, 77)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5myuy"]
+atlas = ExtResource("4_irqmu")
+region = Rect2(1, 0, 48, 79)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nxrmt"]
+atlas = ExtResource("4_irqmu")
+region = Rect2(93, 0, 46, 79)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4fa1o"]
+atlas = ExtResource("4_irqmu")
+region = Rect2(180, 0, 51, 79)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7t0mu"]
+atlas = ExtResource("4_irqmu")
+region = Rect2(260, 0, 60, 79)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2u6df"]
+atlas = ExtResource("2_7dyfw")
+region = Rect2(0, 0, 55, 61)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nmafc"]
+atlas = ExtResource("2_7dyfw")
+region = Rect2(89, 0, 55, 61)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oyfmi"]
+atlas = ExtResource("2_7dyfw")
+region = Rect2(167, 0, 67, 61)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n0lfr"]
+atlas = ExtResource("2_7dyfw")
+region = Rect2(258, 0, 64, 61)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jmbcr"]
+atlas = ExtResource("2_7dyfw")
+region = Rect2(348, 0, 65, 61)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4hqdd"]
+atlas = ExtResource("2_7dyfw")
+region = Rect2(438, 0, 65, 61)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xrivr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i48dj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_woast")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0im8o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x0yps")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5myuy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nxrmt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4fa1o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7t0mu")
+}],
+"loop": 1,
+"name": &"jump",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2u6df")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nmafc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oyfmi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n0lfr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jmbcr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4hqdd")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 16.0
+}]
+
+[node name="Naruto" type="CharacterBody2D" unique_id=1241212384]
+script = ExtResource("1_7dyfw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1143576525]
+visible = false
+position = Vector2(151, 292)
+shape = SubResource("CapsuleShape2D_7t0ai")
+debug_color = Color(0, 0.6, 0.69803923, 0.10980392)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=795593093]
+texture_filter = 1
+position = Vector2(93, 153)
+sprite_frames = SubResource("SpriteFrames_xrivr")
+animation = &"jump"
+autoplay = "idle"
+flip_h = true
+
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]

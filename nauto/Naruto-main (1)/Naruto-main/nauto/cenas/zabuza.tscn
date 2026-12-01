@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://gfavvbjjmi8d"]
+
+[ext_resource type="Texture2D" uid="uid://bj1s5u3lunbf2" path="res://personagens png/zabuza-parado.png" id="1_du4fo"]
+[ext_resource type="Script" uid="uid://dq0smliggd7mk" path="res://scripts/zabuza.gd" id="1_hkiyk"]
+[ext_resource type="Texture2D" uid="uid://d3tcf6c5hvopf" path="res://personagens png/zabuza-morte.png" id="2_y0wb6"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_xrivr"]
+radius = 15.0
+height = 52.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l1av7"]
+atlas = ExtResource("2_y0wb6")
+region = Rect2(0, 0, 73, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8jjgh"]
+atlas = ExtResource("2_y0wb6")
+region = Rect2(82, 0, 52, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ry182"]
+atlas = ExtResource("2_y0wb6")
+region = Rect2(145, 0, 51, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hkiyk"]
+atlas = ExtResource("1_du4fo")
+region = Rect2(0, 0, 65, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y0wb6"]
+atlas = ExtResource("1_du4fo")
+region = Rect2(65, 0, 65, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w1csb"]
+atlas = ExtResource("1_du4fo")
+region = Rect2(130, 0, 65, 66)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_13qdw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l1av7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8jjgh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ry182")
+}],
+"loop": 0,
+"name": &"dead",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hkiyk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y0wb6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w1csb")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 6.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xrivr"]
+size = Vector2(20, 50)
+
+[node name="zabuza" type="CharacterBody2D" unique_id=1378488476]
+collision_layer = 4
+script = ExtResource("1_hkiyk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1653130934]
+visible = false
+shape = SubResource("CapsuleShape2D_xrivr")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=985718466]
+position = Vector2(12, -4)
+sprite_frames = SubResource("SpriteFrames_13qdw")
+animation = &"walk"
+autoplay = "walk"
+
+[node name="hitbox" type="Area2D" parent="." unique_id=118650360]
+visible = false
+collision_layer = 4
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hitbox" unique_id=1716910695]
+shape = SubResource("RectangleShape2D_xrivr")
+debug_color = Color(0.9302176, 0.19430354, 0.4593768, 0.41960785)
+
+[node name="WallDetector" type="RayCast2D" parent="." unique_id=1906140759]
+visible = false
+position = Vector2(0, 20)
+target_position = Vector2(45, 0)
+
+[node name="GroundDetector" type="RayCast2D" parent="." unique_id=515872223]
+visible = false
+position = Vector2(40, -8)
+target_position = Vector2(0, 40)

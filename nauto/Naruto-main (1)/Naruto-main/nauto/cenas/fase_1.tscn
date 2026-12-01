@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://dvsbdbqs4d8bi"]
+
+[ext_resource type="Script" uid="uid://c8o2g623iqx8u" path="res://scripts/fase_1.gd" id="1_vs23y"]
+[ext_resource type="PackedScene" uid="uid://1y7c0qes18cf" path="res://cenas/player.tscn" id="2_82wpy"]
+[ext_resource type="PackedScene" uid="uid://gfavvbjjmi8d" path="res://cenas/zabuza.tscn" id="3_82wpy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_13qdw"]
+size = Vector2(534, 29)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_82wpy"]
+size = Vector2(87, 201.5)
+
+[node name="Fase1" type="Node2D" unique_id=1363562550]
+script = ExtResource("1_vs23y")
+
+[node name="player" parent="." unique_id=88221611 instance=ExtResource("2_82wpy")]
+position = Vector2(91, 537)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1192519815]
+position = Vector2(0, -1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1261757161]
+position = Vector2(266, 646)
+shape = SubResource("RectangleShape2D_13qdw")
+debug_color = Color(0.24916494, 0.63089794, 0.23348466, 0.41960785)
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=470932116]
+position = Vector2(670, -2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=478295875]
+position = Vector2(266, 646)
+shape = SubResource("RectangleShape2D_13qdw")
+debug_color = Color(0.24916494, 0.63089794, 0.23348466, 0.41960785)
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1932739255]
+position = Vector2(124, 71)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=615160794]
+position = Vector2(1034, 494)
+shape = SubResource("RectangleShape2D_82wpy")
+debug_color = Color(0.24916494, 0.63089794, 0.23348466, 0.41960785)
+
+[node name="zabuza" parent="." unique_id=1378488476 instance=ExtResource("3_82wpy")]
+position = Vector2(737, 525)
