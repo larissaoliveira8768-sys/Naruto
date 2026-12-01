@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cbcaew3b523js"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_86ap7"]
+size = Vector2(224, 34)
+
+[node name="plataforma final" type="StaticBody2D" unique_id=118200826]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=263067340]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1199119133]
+position = Vector2(1044, 633)
+shape = SubResource("RectangleShape2D_86ap7")

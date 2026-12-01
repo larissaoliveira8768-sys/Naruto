@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://jso8mu0k48t0"]
+
+[ext_resource type="Script" uid="uid://cmaa48qm0dehb" path="res://scripts/chakra.gd" id="1_bewfi"]
+
+[node name="Chakra" type="Control" unique_id=1821933392]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bewfi")
+
+[node name="Image" type="TextureRect" parent="." unique_id=1882626737]
+layout_mode = 0
+offset_right = 66.0
+offset_bottom = 54.0

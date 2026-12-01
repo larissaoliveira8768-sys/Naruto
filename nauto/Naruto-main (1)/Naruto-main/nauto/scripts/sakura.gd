@@ -1,5 +1,5 @@
 extends CharacterBody2D
-
+var chakra: int = 0
 enum PlayerState {
 	idle,
 	walk,
@@ -112,3 +112,25 @@ func _on_hitbox_area_entered(area: Area2D) -> void:
 
 func _on_reload_timer_timeout() -> void:
 	get_tree().reload_current_scene()
+	
+
+
+
+
+signal chakra_atualizado(valor)
+
+func adicionar_chakra(quantidade: int):
+	chakra += quantidade
+	chakra_atualizado.emit(chakra)
+
+func chakra_pequeno():
+	adicionar_chakra(20)
+
+func chakra_medio():
+	adicionar_chakra(30)
+
+func chakra_grande():
+	adicionar_chakra(50)
+
+func chakra_click():
+	adicionar_chakra(10)
