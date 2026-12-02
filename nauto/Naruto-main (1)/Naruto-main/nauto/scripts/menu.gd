@@ -2,7 +2,6 @@
 extends Control
 
 @onready var jogar_button = $VBoxContainer/jogar
-@onready var fases_button = $VBoxContainer/personagem
 @onready var sair_button = $VBoxContainer/Sair
 @onready var titulo = $titulo
 
