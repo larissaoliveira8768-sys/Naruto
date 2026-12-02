@@ -17,6 +17,7 @@ var status: PlayerState
 
 func _ready() -> void:
 	go_to_idle_state()
+		
 
 
 func _physics_process(delta: float) -> void:

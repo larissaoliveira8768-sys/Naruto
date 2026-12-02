@@ -127,12 +127,13 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xrivr"]
 size = Vector2(20, 66)
 
-[node name="Sakura" type="CharacterBody2D" unique_id=468560958]
+[node name="Sakura" type="CharacterBody2D" unique_id=468560958 groups=["morte"]]
 collision_layer = 2
 script = ExtResource("1_5e7eh")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=906294035]
 visible = false
+light_mask = 2
 shape = SubResource("CapsuleShape2D_es2mj")
 debug_color = Color(0, 0.6, 0.69803923, 0.05882353)
 

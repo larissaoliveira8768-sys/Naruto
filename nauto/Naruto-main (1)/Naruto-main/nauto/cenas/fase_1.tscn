@@ -4,56 +4,22 @@
 [ext_resource type="PackedScene" uid="uid://1y7c0qes18cf" path="res://cenas/player.tscn" id="2_82wpy"]
 [ext_resource type="PackedScene" uid="uid://gfavvbjjmi8d" path="res://cenas/zabuza.tscn" id="3_82wpy"]
 [ext_resource type="PackedScene" uid="uid://ceaseixii6m5n" path="res://cenas/plataformafixa.tscn" id="4_8tohf"]
-[ext_resource type="Texture2D" uid="uid://uiprpyj0am38" path="res://Terrain (16 x 16).png" id="5_8tohf"]
+[ext_resource type="Script" uid="uid://blk5hgvrqvd47" path="res://cenas/portal.gd" id="7_sddlu"]
+[ext_resource type="Texture2D" uid="uid://d7xa2jl7f66t" path="res://imagens/PORTAL BLUE-Sheet.png" id="8_binw8"]
 [ext_resource type="PackedScene" uid="uid://dgbr1ixl1r5qa" path="res://cenas/plataformas.tscn" id="8_llxwe"]
-[ext_resource type="Script" uid="uid://ci4tpjur63fhn" path="res://cenas/areada_morte.gd" id="10_llxwe"]
+[ext_resource type="Script" uid="uid://ci4tpjur63fhn" path="res://scripts/areada_morte.gd" id="10_llxwe"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_86ap7"]
 size = Vector2(3561.5, 12)
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qe0rj"]
-texture = ExtResource("5_8tohf")
-3:1/0 = 0
-4:1/0 = 0
-5:1/0 = 0
-11:1/0 = 0
-3:2/0 = 0
-4:2/0 = 0
-5:2/0 = 0
-11:2/0 = 0
-1:3/0 = 0
-2:3/0 = 0
-3:3/0 = 0
-4:3/0 = 0
-5:3/0 = 0
-6:3/0 = 0
-7:3/0 = 0
-9:3/0 = 0
-10:3/0 = 0
-11:3/0 = 0
-12:3/0 = 0
-13:3/0 = 0
-15:3/0 = 0
-1:4/0 = 0
-2:4/0 = 0
-3:4/0 = 0
-4:4/0 = 0
-5:4/0 = 0
-6:4/0 = 0
-7:4/0 = 0
-11:4/0 = 0
-3:5/0 = 0
-4:5/0 = 0
-5:5/0 = 0
-11:5/0 = 0
-3:6/0 = 0
-4:6/0 = 0
-5:6/0 = 0
-4:8/0 = 0
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_475nj"]
+size = Vector2(22.5, 665.6875)
 
-[sub_resource type="TileSet" id="TileSet_007v2"]
-physics_layer_0/collision_layer = 1
-sources/0 = SubResource("TileSetAtlasSource_qe0rj")
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8imwq"]
+size = Vector2(7, 661)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oxwy5"]
+size = Vector2(61, 84)
 
 [node name="Fase1" type="Node2D" unique_id=1363562550]
 script = ExtResource("1_vs23y")
@@ -65,10 +31,10 @@ offset_right = 1156.0
 offset_bottom = 643.0
 
 [node name="player" parent="." unique_id=88221611 groups=["morte", "player"] instance=ExtResource("2_82wpy")]
-position = Vector2(91, 537)
+position = Vector2(50, 127)
 
 [node name="zabuza" parent="." unique_id=1378488476 instance=ExtResource("3_82wpy")]
-position = Vector2(2704, 354)
+position = Vector2(3390, 561)
 
 [node name="AreadaMorte" type="Area2D" parent="." unique_id=742835641 groups=["morte", "player"]]
 position = Vector2(518, 255)
@@ -78,18 +44,11 @@ script = ExtResource("10_llxwe")
 position = Vector2(1223, 396)
 shape = SubResource("RectangleShape2D_86ap7")
 
-[node name="terreno" type="TileMapLayer" parent="." unique_id=304014524]
-z_index = -1
-position = Vector2(16, -9)
-tile_set = SubResource("TileSet_007v2")
-rendering_quadrant_size = 24
-physics_quadrant_size = 50
-
 [node name="plataformas" parent="." unique_id=966791423 instance=ExtResource("8_llxwe")]
 position = Vector2(98, 342)
 
 [node name="plataformas8" parent="plataformas" unique_id=664006748 instance=ExtResource("8_llxwe")]
-position = Vector2(2497, 38)
+position = Vector2(3243, 238)
 
 [node name="plataformas2" parent="plataformas" unique_id=583815215 instance=ExtResource("8_llxwe")]
 position = Vector2(301, -72)
@@ -110,10 +69,35 @@ position = Vector2(1251, -81)
 position = Vector2(1533, -285)
 
 [node name="plataformas9" parent="plataformas" unique_id=420700167 instance=ExtResource("8_llxwe")]
-position = Vector2(2067, -294)
+position = Vector2(1969, -194)
 
 [node name="plataformafixa" parent="." unique_id=493378810 instance=ExtResource("4_8tohf")]
-position = Vector2(15, 179)
+position = Vector2(6, 149)
 
 [node name="plataformafixa2" parent="plataformafixa" unique_id=1387181272 instance=ExtResource("4_8tohf")]
-position = Vector2(2095, -28)
+position = Vector2(1801, 120)
+
+[node name="Barreiras" type="StaticBody2D" parent="." unique_id=1016794855]
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Barreiras" unique_id=297360706]
+position = Vector2(3533.75, 330.15625)
+shape = SubResource("RectangleShape2D_475nj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Barreiras" unique_id=2146874389]
+position = Vector2(-6.5, 320.5)
+shape = SubResource("RectangleShape2D_8imwq")
+
+[node name="portal" type="Area2D" parent="." unique_id=491110701]
+position = Vector2(525, 241)
+script = ExtResource("7_sddlu")
+
+[node name="Sprite2D" type="Sprite2D" parent="portal" unique_id=278652420]
+position = Vector2(16.000061, 2)
+scale = Vector2(0.11328156, 1.09375)
+texture = ExtResource("8_binw8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="portal" unique_id=1564244008]
+light_mask = 2
+position = Vector2(10.5, -4)
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("RectangleShape2D_oxwy5")
