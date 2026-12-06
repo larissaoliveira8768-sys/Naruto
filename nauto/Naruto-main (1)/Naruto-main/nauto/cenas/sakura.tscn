@@ -144,7 +144,7 @@ autoplay = "idle"
 frame = 3
 frame_progress = 1.0
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1153774100 groups=["player"]]
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1153774100]
 zoom = Vector2(2.2, 2.2)
 limit_left = 0
 limit_top = 0
