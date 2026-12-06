@@ -145,6 +145,12 @@ autoplay = "idle"
 frame = 3
 frame_progress = 1.0
 
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1153774100]
+zoom = Vector2(2.2, 2.2)
+limit_left = 0
+limit_top = 0
+limit_smoothed = true
+
 [node name="hitbox" type="Area2D" parent="." unique_id=2116481457]
 visible = false
 collision_layer = 2

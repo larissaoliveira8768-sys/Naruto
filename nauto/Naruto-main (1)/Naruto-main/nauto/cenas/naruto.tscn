@@ -179,6 +179,15 @@ animation = &"dead"
 autoplay = "idle"
 flip_h = true
 
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1185741866]
+ignore_rotation = false
+zoom = Vector2(2.2, 2.2)
+limit_left = 0
+limit_top = 0
+limit_smoothed = true
+position_smoothing_enabled = true
+rotation_smoothing_enabled = true
+
 [node name="hitbox" type="Area2D" parent="." unique_id=1537031434]
 visible = false
 collision_layer = 2

@@ -1,17 +1,24 @@
 [gd_scene format=3 uid="uid://dgbr1ixl1r5qa"]
 
-[ext_resource type="Texture2D" uid="uid://seja0onowcdg" path="res://imagens/plataformas/eplataforma (1)/03_galho.png" id="1_t6itj"]
+[ext_resource type="Script" uid="uid://bnsum7ro04hub" path="res://scripts/moving_plataform.gd" id="1_u5cak"]
+[ext_resource type="Texture2D" uid="uid://bt24xrw1o57x2" path="res://imagens/plataformas/eplataforma (1)/01_grama.png" id="2_2lltu"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_86ap7"]
-size = Vector2(185.5, 28)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_es2mj"]
+size = Vector2(88.32001, 20)
 
-[node name="plataformas" type="StaticBody2D" unique_id=966791423]
+[node name="moving_plataform" type="Node2D" unique_id=2112049671]
+script = ExtResource("1_u5cak")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=851144862]
-position = Vector2(97, 22.999996)
-scale = Vector2(1.9166666, 0.31770837)
-texture = ExtResource("1_t6itj")
+[node name="platform" type="AnimatableBody2D" parent="." unique_id=754391874]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1357693430]
-position = Vector2(96.25, 19)
-shape = SubResource("RectangleShape2D_86ap7")
+[node name="Sprite2D" type="Sprite2D" parent="platform" unique_id=2145861253]
+position = Vector2(2, -5.5)
+scale = Vector2(1.0416666, 0.8854167)
+texture = ExtResource("2_2lltu")
+region_enabled = true
+region_rect = Rect2(0, 65.5, 93, 19)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform" unique_id=27092264]
+position = Vector2(3.9999971, -5.5)
+scale = Vector2(1.0416666, 0.88541645)
+shape = SubResource("RectangleShape2D_es2mj")

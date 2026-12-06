@@ -38,15 +38,15 @@ expand_mode = 1
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1573790017]
 layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -154.0
-offset_top = -140.5
-offset_right = 154.0
-offset_bottom = 140.5
+anchors_preset = -1
+anchor_left = 0.277
+anchor_top = 0.425
+anchor_right = 0.633
+anchor_bottom = 0.71500003
+offset_left = 21.34198
+offset_top = -0.1000061
+offset_right = 0.5180054
+offset_bottom = 0.3199768
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 40
