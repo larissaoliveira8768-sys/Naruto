@@ -163,6 +163,7 @@ animations = [{
 size = Vector2(20, 69)
 
 [node name="Naruto" type="CharacterBody2D" unique_id=1241212384 groups=["player"]]
+collision_layer = 2
 script = ExtResource("1_7dyfw")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1143576525]

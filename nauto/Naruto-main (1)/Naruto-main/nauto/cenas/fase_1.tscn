@@ -140,7 +140,9 @@ position = Vector2(6719, 524)
 metadata/_edit_lock_ = true
 
 [node name="AreadaMorte" type="Area2D" parent="." unique_id=742835641 groups=["morte", "player"]]
-position = Vector2(518, 255)
+position = Vector2(518, 235)
+collision_layer = 8
+collision_mask = 2
 script = ExtResource("10_llxwe")
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="AreadaMorte" unique_id=232332639]
@@ -332,3 +334,5 @@ position = Vector2(-3774, 74)
 
 [node name="Chakra31" parent="Chakras" unique_id=839142152 instance=ExtResource("10_fi7t6")]
 position = Vector2(-3888, 160)
+
+[connection signal="body_entered" from="AreadaMorte" to="AreadaMorte" method="_on_body_entered"]

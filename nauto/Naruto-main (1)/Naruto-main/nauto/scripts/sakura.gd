@@ -1,12 +1,12 @@
 extends CharacterBody2D
-var chakra: int = 0
+
 enum PlayerState {
 	idle,
 	walk,
 	jump,
 	dead
 }
-
+var chakra: int = 0
 @onready var animated: AnimatedSprite2D = $AnimatedSprite2D
 @onready var reload_timer: Timer = $ReloadTimer
 
@@ -17,6 +17,7 @@ var status: PlayerState
 
 func _ready() -> void:
 	go_to_idle_state()
+		
 
 
 func _physics_process(delta: float) -> void:
@@ -55,6 +56,7 @@ func go_to_dead_state():
 	animated.play("dead")
 	velocity = Vector2.ZERO
 	reload_timer.start()
+
 
 func idle_state():
 	move()
@@ -109,13 +111,8 @@ func _on_hitbox_area_entered(area: Area2D) -> void:
 			go_to_dead_state()
 		
 
-
 func _on_reload_timer_timeout() -> void:
 	get_tree().reload_current_scene()
-	
-
-
-
 
 signal chakra_atualizado(valor)
 
