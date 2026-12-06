@@ -1,22 +1,11 @@
 
-extends Control
+extends Area2D
 
-var chakra: int = 0
+func _ready():
+	body_entered.connect(_on_body_entered)
 
-signal chakra_atualizado(valor)
 
-func adicionar_chakra(quantidade: int):
-	chakra += quantidade
-	chakra_atualizado.emit(chakra)
-
-func chakra_pequeno():
-	adicionar_chakra(20)
-
-func chakra_medio():
-	adicionar_chakra(30)
-
-func chakra_grande():
-	adicionar_chakra(50)
-
-func chakra_click():
-	adicionar_chakra(10)
+func _on_body_entered(body):
+	if body.is_in_group("player"):
+		body.adicionar_chakra(10)
+		queue_free()

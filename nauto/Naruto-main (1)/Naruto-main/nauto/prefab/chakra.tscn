@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://jso8mu0k48t0"]
+
+[ext_resource type="Script" uid="uid://cmaa48qm0dehb" path="res://scripts/chakra.gd" id="1_bewfi"]
+[ext_resource type="Texture2D" uid="uid://bsfgwu03rbq01" path="res://chacra.png" id="2_g6sms"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_es2mj"]
+radius = 13.038404
+
+[node name="Chakra" type="Area2D" unique_id=408337440]
+script = ExtResource("1_bewfi")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1781399482]
+light_mask = 8
+scale = Vector2(0.24590163, 0.2142857)
+texture = ExtResource("2_g6sms")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1497726918]
+light_mask = 9
+shape = SubResource("CircleShape2D_es2mj")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
