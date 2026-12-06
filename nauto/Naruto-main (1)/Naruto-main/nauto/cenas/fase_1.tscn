@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://1y7c0qes18cf" path="res://cenas/player.tscn" id="2_82wpy"]
 [ext_resource type="Texture2D" uid="uid://ce7jg51j3dp0h" path="res://BackGround/baixados (45).jpg" id="2_binw8"]
 [ext_resource type="PackedScene" uid="uid://gfavvbjjmi8d" path="res://cenas/zabuza.tscn" id="3_82wpy"]
+[ext_resource type="Script" uid="uid://daly66p6xhwr8" path="res://cenas/hud_manager.gd" id="3_fi7t6"]
 [ext_resource type="Texture2D" uid="uid://bocidh187rcwu" path="res://imagens/plataformas/popo.png" id="7_binw8"]
 [ext_resource type="Script" uid="uid://blk5hgvrqvd47" path="res://scripts/portal.gd" id="7_sddlu"]
 [ext_resource type="Texture2D" uid="uid://bt24xrw1o57x2" path="res://imagens/plataformas/eplataforma (1)/01_grama.png" id="8_eefc5"]
@@ -132,12 +133,65 @@ offset_bottom = 885.0
 texture = ExtResource("2_binw8")
 metadata/_edit_lock_ = true
 
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1436925085]
+
+[node name="control" type="Control" parent="HUD" unique_id=167997417]
+z_index = 4
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -3.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_fi7t6")
+
+[node name="conteiner" type="MarginContainer" parent="HUD/control" unique_id=725724188]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="chakras_container" type="HBoxContainer" parent="HUD/control/conteiner" unique_id=1588096741]
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="chakras_couter" type="Label" parent="HUD/control/conteiner/chakras_container" unique_id=1852322382]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(0.07058824, 0.07058824, 0.07058824, 1)
+theme_override_font_sizes/font_size = 63
+text = "000"
+
+[node name="score_conteiner" type="HBoxContainer" parent="HUD/control/conteiner" unique_id=364080648]
+layout_mode = 2
+size_flags_horizontal = 8
+
+[node name="score_label" type="Label" parent="HUD/control/conteiner/score_conteiner" unique_id=1460948019]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(0.07058824, 0.07058824, 0.07058824, 1)
+theme_override_font_sizes/font_size = 63
+text = "score : "
+
+[node name="score_couter" type="Label" parent="HUD/control/conteiner/score_conteiner" unique_id=259042430]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(0.07058824, 0.07058824, 0.07058824, 1)
+theme_override_font_sizes/font_size = 63
+text = "00000"
+
 [node name="player" parent="." unique_id=88221611 instance=ExtResource("2_82wpy")]
 position = Vector2(68, 227)
 
 [node name="zabuza" parent="." unique_id=1378488476 instance=ExtResource("3_82wpy")]
 position = Vector2(6719, 524)
-metadata/_edit_lock_ = true
 
 [node name="AreadaMorte" type="Area2D" parent="." unique_id=742835641 groups=["morte", "player"]]
 position = Vector2(518, 255)
@@ -148,7 +202,6 @@ position = Vector2(2896, 382)
 shape = SubResource("RectangleShape2D_86ap7")
 
 [node name="Barreiras" type="StaticBody2D" parent="." unique_id=1016794855]
-metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="Barreiras" unique_id=297360706]
 position = Vector2(6823.5, 451.07813)
@@ -165,7 +218,6 @@ shape = SubResource("RectangleShape2D_es2mj")
 [node name="portal" type="Area2D" parent="." unique_id=491110701]
 position = Vector2(525, 241)
 script = ExtResource("7_sddlu")
-metadata/_edit_lock_ = true
 
 [node name="Sprite2D" type="Sprite2D" parent="portal" unique_id=278652420]
 position = Vector2(6271, 239)
@@ -244,7 +296,7 @@ position = Vector2(6110, 341)
 position = Vector2(-5990, 99)
 
 [node name="Chakra2" parent="Chakras" unique_id=1529145750 instance=ExtResource("10_fi7t6")]
-position = Vector2(-5838, 155)
+position = Vector2(-5835, 149)
 
 [node name="Chakra3" parent="Chakras" unique_id=727375511 instance=ExtResource("10_fi7t6")]
 position = Vector2(-5710, -29)
