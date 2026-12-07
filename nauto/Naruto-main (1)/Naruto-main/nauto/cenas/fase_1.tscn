@@ -194,6 +194,7 @@ position = Vector2(68, 227)
 position = Vector2(6719, 524)
 
 [node name="AreadaMorte" type="Area2D" parent="." unique_id=742835641 groups=["morte", "player"]]
+visible = false
 position = Vector2(518, 235)
 collision_layer = 8
 collision_mask = 2
@@ -204,22 +205,28 @@ position = Vector2(2896, 382)
 shape = SubResource("RectangleShape2D_86ap7")
 
 [node name="Barreiras" type="StaticBody2D" parent="." unique_id=1016794855]
+visible = false
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="Barreiras" unique_id=297360706]
+visible = false
 position = Vector2(6823.5, 451.07813)
 shape = SubResource("RectangleShape2D_475nj")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Barreiras" unique_id=2146874389]
+visible = false
 position = Vector2(-6.5, 320.5)
 shape = SubResource("RectangleShape2D_8imwq")
 
 [node name="CollisionShape2D3" type="CollisionShape2D" parent="Barreiras" unique_id=907328654]
+visible = false
 position = Vector2(3411.5, 640.5)
 shape = SubResource("RectangleShape2D_es2mj")
 
 [node name="portal" type="Area2D" parent="." unique_id=491110701]
-position = Vector2(525, 241)
+position = Vector2(528, 235)
+collision_mask = 2
 script = ExtResource("7_sddlu")
+proxima_fase = "uid://bcurtv6iuflwh"
 
 [node name="Sprite2D" type="Sprite2D" parent="portal" unique_id=278652420]
 position = Vector2(6271, 239)
@@ -228,8 +235,9 @@ texture = ExtResource("7_binw8")
 metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="portal" unique_id=1564244008]
+visible = false
 light_mask = 2
-position = Vector2(6281, 250)
+position = Vector2(6275, 246)
 scale = Vector2(0.99999994, 0.99999994)
 shape = SubResource("CapsuleShape2D_binw8")
 metadata/_edit_lock_ = true
@@ -388,3 +396,4 @@ position = Vector2(-3774, 74)
 position = Vector2(-3888, 160)
 
 [connection signal="body_entered" from="AreadaMorte" to="AreadaMorte" method="_on_body_entered"]
+[connection signal="body_entered" from="portal" to="portal" method="_on_body_entered"]

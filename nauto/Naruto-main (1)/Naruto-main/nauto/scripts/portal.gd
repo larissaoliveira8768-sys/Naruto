@@ -1,15 +1,10 @@
 extends Area2D
 
-# Caminho para a próxima cena (substitua pelo caminho correto do seu arquivo .tscn)
-@export_file("res://cenas/fase_2.tscn") var proxima_fase: String
-
-func _ready() -> void:
-	body_entered.connect(_on_body_entered)
+@export_file("*.tscn") var proxima_fase: String
 
 func _on_body_entered(body: Node) -> void:
 	if body.is_in_group("player"):
-		if proxima_fase:
-			# Carrega a nova fase de forma segura
-			get_tree().call_deferred("res://cenas/fase_2.tscn")
+		if proxima_fase != "":
+			get_tree().call_deferred("change_scene_to_file", proxima_fase)
 		else:
-			print("Erro: Nenhuma cena configurada no portão!")
+			print("Erro: Nenhuma cena configurada no portal!")

@@ -19,6 +19,7 @@ region_enabled = true
 region_rect = Rect2(0, 65.5, 93, 19)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="platform" unique_id=27092264]
+visible = false
 position = Vector2(3.9999971, -5.5)
 scale = Vector2(1.0416666, 0.88541645)
 shape = SubResource("RectangleShape2D_es2mj")
