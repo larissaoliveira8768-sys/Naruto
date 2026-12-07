@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dj26pcfcr4pgr"]
+
+[ext_resource type="Script" uid="uid://bcpxwtcxxo11c" path="res://cenas/barra_score.gd" id="1_kqorm"]
+
+[node name="Hud" type="Control" unique_id=1473563277]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_kqorm")
