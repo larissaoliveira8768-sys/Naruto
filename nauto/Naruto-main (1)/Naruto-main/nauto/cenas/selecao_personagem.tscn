@@ -1,6 +1,15 @@
 [gd_scene format=3 uid="uid://bhv0egp7t58tf"]
 
 [ext_resource type="Script" uid="uid://dwcjhullbvabq" path="res://scripts/selecao_personagem.gd" id="1_l080w"]
+[ext_resource type="VideoStream" uid="uid://duxnubfkohr0g" path="res://dfv9nvl-f30a6aed-74e5-4378-8cee-ac16fa1e3a88.ogv" id="2_008lb"]
+[ext_resource type="Shader" uid="uid://m84bgeg37q1" path="res://cenas/blur.gdshader" id="3_kear3"]
+[ext_resource type="Script" uid="uid://20oxxqo8kgog" path="res://cenas/v_box_container.gd" id="4_j0bx5"]
+[ext_resource type="FontFile" uid="uid://cpnk32gslu83e" path="res://njnaruto.ttf" id="5_in5fv"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_idw7s"]
+shader = ExtResource("3_kear3")
+shader_parameter/blur_radius = 6.0
+shader_parameter/dark_amount = 0.25
 
 [node name="SelecaoPersonagem" type="Control" unique_id=1989129451]
 layout_mode = 3
@@ -11,37 +20,59 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_l080w")
 
-[node name="BG" type="TextureRect" parent="." unique_id=203305690]
-layout_mode = 0
-offset_right = 1154.0
-offset_bottom = 646.0
+[node name="FundoAnimado3" type="VideoStreamPlayer" parent="." unique_id=1395715526]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stream = ExtResource("2_008lb")
+autoplay = true
+expand = true
+loop = true
+
+[node name="Blur" type="ColorRect" parent="." unique_id=70005530]
+material = SubResource("ShaderMaterial_idw7s")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="Label" type="Label" parent="." unique_id=435717293]
 layout_mode = 1
-anchors_preset = 5
-anchor_left = 0.5
-anchor_right = 0.5
-offset_left = -445.0
-offset_right = 447.0
-offset_bottom = 103.0
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 7.0
+offset_top = 156.0
+offset_right = 7.0
+offset_bottom = 259.0
 grow_horizontal = 2
-theme_override_font_sizes/font_size = 75
-text = "Escolha seu personagem"
+theme_override_colors/font_color = Color(2.612, 7.145, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 14
+theme_override_constants/shadow_outline_size = 3
+theme_override_fonts/font = ExtResource("5_in5fv")
+theme_override_font_sizes/font_size = 72
+text = "ESCOLHA SEU PERSONAGEM"
+horizontal_alignment = 1
+vertical_alignment = 2
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=501726247]
 layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -339.0
-offset_top = -61.0
-offset_right = 326.0
-offset_bottom = 31.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 108.0
+offset_bottom = 108.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 30
+alignment = 1
+script = ExtResource("4_j0bx5")
+button_font = ExtResource("5_in5fv")
 
 [node name="naruto" type="Button" parent="VBoxContainer" unique_id=740747007]
 layout_mode = 2
