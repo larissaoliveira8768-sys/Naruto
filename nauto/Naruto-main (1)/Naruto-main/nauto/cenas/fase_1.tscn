@@ -133,7 +133,63 @@ offset_bottom = 885.0
 texture = ExtResource("2_binw8")
 metadata/_edit_lock_ = true
 
+[node name="HUDD" type="CanvasLayer" parent="." unique_id=656171871]
+
+[node name="Control" type="Control" parent="HUDD" unique_id=2071608921]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="MarginContainer" type="MarginContainer" parent="HUDD/Control" unique_id=1911762518]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="LeftTopBox" type="HBoxContainer" parent="HUDD/Control/MarginContainer" unique_id=113208949]
+layout_mode = 2
+
+[node name="StatsContainer" type="VBoxContainer" parent="HUDD/Control/MarginContainer/LeftTopBox" unique_id=795895499]
+layout_mode = 2
+
+[node name="LifeContainer" type="HBoxContainer" parent="HUDD/Control/MarginContainer/LeftTopBox/StatsContainer" unique_id=2005334214]
+layout_mode = 2
+
+[node name="PlayerLife" type="TextureRect" parent="HUDD/Control/MarginContainer/LeftTopBox/StatsContainer/LifeContainer" unique_id=1089255985]
+layout_mode = 2
+
+[node name="HeartsContainer" type="HBoxContainer" parent="HUDD/Control/MarginContainer/LeftTopBox/StatsContainer/LifeContainer" unique_id=1885541423]
+layout_mode = 2
+
+[node name="ScoreContainer" type="HBoxContainer" parent="HUDD/Control/MarginContainer/LeftTopBox/StatsContainer/LifeContainer" unique_id=1917273576]
+layout_mode = 2
+
+[node name="ScoreLabel" type="Label" parent="HUDD/Control/MarginContainer/LeftTopBox/StatsContainer/LifeContainer/ScoreContainer" unique_id=1993329473]
+layout_mode = 2
+
+[node name="RightTopBox" type="VBoxContainer" parent="HUDD/Control/MarginContainer" unique_id=227129035]
+layout_mode = 2
+
+[node name="ChakraContainer" type="HBoxContainer" parent="HUDD/Control/MarginContainer/RightTopBox" unique_id=1276033731]
+layout_mode = 2
+
+[node name="ChakraLabel" type="Label" parent="HUDD/Control/MarginContainer/RightTopBox/ChakraContainer" unique_id=157647307]
+layout_mode = 2
+
+[node name="ChakraIcon" type="TextureRect" parent="HUDD/Control/MarginContainer/RightTopBox/ChakraContainer" unique_id=216684211]
+layout_mode = 2
+
+[node name="GemContainer" type="HBoxContainer" parent="HUDD/Control/MarginContainer/RightTopBox" unique_id=1112183031]
+layout_mode = 2
+
+[node name="GemLabel" type="Label" parent="HUDD/Control/MarginContainer/RightTopBox/GemContainer" unique_id=724699910]
+layout_mode = 2
+
+[node name="ChakraIcon" type="TextureRect" parent="HUDD/Control/MarginContainer/RightTopBox/GemContainer" unique_id=1513879874]
+layout_mode = 2
+
 [node name="HUD" type="CanvasLayer" parent="." unique_id=1436925085]
+visible = false
 
 [node name="control" type="Control" parent="HUD" unique_id=167997417]
 z_index = 4
