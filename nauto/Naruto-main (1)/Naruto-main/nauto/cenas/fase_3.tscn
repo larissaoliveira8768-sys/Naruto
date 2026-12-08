@@ -8,6 +8,9 @@
 [ext_resource type="Texture2D" uid="uid://bocidh187rcwu" path="res://imagens/plataformas/popo.png" id="6_bvbbl"]
 [ext_resource type="Script" uid="uid://ci4tpjur63fhn" path="res://scripts/areada_morte.gd" id="7_bvbbl"]
 [ext_resource type="PackedScene" uid="uid://jso8mu0k48t0" path="res://prefab/chakra.tscn" id="8_jx2hm"]
+[ext_resource type="Script" uid="uid://cvjic1vd0uexq" path="res://cenas/hud1.gd" id="9_0qjyj"]
+[ext_resource type="Texture2D" uid="uid://bsfgwu03rbq01" path="res://imagens/chacra.png" id="10_tahew"]
+[ext_resource type="FontFile" uid="uid://cpnk32gslu83e" path="res://njnaruto.ttf" id="11_qyyq5"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_xrivr"]
 radius = 36.0
@@ -82,6 +85,12 @@ sources/0 = SubResource("TileSetAtlasSource_y0l7c")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_es2mj"]
 size = Vector2(178, 1053.5)
+
+[sub_resource type="LabelSettings" id="LabelSettings_jexfb"]
+font = ExtResource("11_qyyq5")
+font_size = 35
+outline_size = 5
+outline_color = Color(0, 0, 0, 1)
 
 [node name="Fase3" type="Node2D" unique_id=82736265]
 script = ExtResource("1_5fwak")
@@ -175,51 +184,6 @@ shape = SubResource("RectangleShape2D_es2mj")
 position = Vector2(4354, 346)
 shape = SubResource("RectangleShape2D_es2mj")
 
-[node name="HUD" type="CanvasLayer" parent="." unique_id=1627486411]
-
-[node name="control" type="Control" parent="HUD" unique_id=2062831318]
-layout_mode = 3
-anchors_preset = 0
-offset_left = -78.0
-offset_right = 1161.0
-offset_bottom = 649.0
-
-[node name="container" type="MarginContainer" parent="HUD/control" unique_id=1026608565]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="chakra_container" type="HBoxContainer" parent="HUD/control/container" unique_id=2069590081]
-layout_mode = 2
-size_flags_horizontal = 0
-size_flags_vertical = 0
-
-[node name="chakra_couter" type="Label" parent="HUD/control/container/chakra_container" unique_id=1202057078]
-layout_mode = 2
-theme_override_font_sizes/font_size = 83
-text = "000"
-
-[node name="score_container" type="HBoxContainer" parent="HUD/control/container" unique_id=45849571]
-layout_mode = 2
-size_flags_horizontal = 8
-size_flags_vertical = 0
-
-[node name="score_label" type="Label" parent="HUD/control/container/score_container" unique_id=630878738]
-layout_mode = 2
-theme_override_font_sizes/font_size = 66
-text = "score:
-"
-
-[node name="score_couter" type="Label" parent="HUD/control/container/score_container" unique_id=1196668280]
-layout_mode = 2
-size_flags_horizontal = 8
-size_flags_vertical = 0
-theme_override_font_sizes/font_size = 68
-text = "00000"
-
 [node name="Chakra" type="Node2D" parent="." unique_id=660876914]
 
 [node name="Chakra2" parent="Chakra" unique_id=408337440 instance=ExtResource("8_jx2hm")]
@@ -254,5 +218,59 @@ position = Vector2(3660, 446)
 
 [node name="Chakra12" parent="Chakra" unique_id=2060177355 instance=ExtResource("8_jx2hm")]
 position = Vector2(3856, 221)
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=376202961]
+script = ExtResource("9_0qjyj")
+
+[node name="Control" type="Control" parent="HUD" unique_id=644221646]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="HUD/Control" unique_id=322100093]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="LeftTopBoxContainer" type="HBoxContainer" parent="HUD/Control" unique_id=628087463]
+layout_mode = 1
+offset_left = 33.0
+offset_top = 5.0
+offset_right = 216.0
+offset_bottom = 187.0
+
+[node name="StatsContainer" type="VBoxContainer" parent="HUD/Control/LeftTopBoxContainer" unique_id=1649202083]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="ChakraContainer" type="HBoxContainer" parent="HUD/Control/LeftTopBoxContainer/StatsContainer" unique_id=1142410525]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="ChakraFoto" type="TextureRect" parent="HUD/Control/LeftTopBoxContainer/StatsContainer/ChakraContainer" unique_id=814067801]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+texture = ExtResource("10_tahew")
+
+[node name="ChakraLabel" type="Label" parent="HUD/Control/LeftTopBoxContainer/StatsContainer/ChakraContainer/ChakraFoto" unique_id=340632253]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 198.0
+offset_top = 73.0
+offset_right = 285.0
+offset_bottom = 113.0
+text = "000"
+label_settings = SubResource("LabelSettings_jexfb")
 
 [connection signal="body_entered" from="AreadaMorte" to="AreadaMorte" method="_on_body_entered"]
