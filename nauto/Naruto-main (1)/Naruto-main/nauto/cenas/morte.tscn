@@ -40,21 +40,19 @@ offset_left = 314.0
 offset_top = 366.0
 offset_right = 807.0
 offset_bottom = 467.0
+script = ExtResource("4_aesa6")
 
 [node name="inicio" type="Button" parent="VBoxContainer" unique_id=1265804679]
 layout_mode = 2
 text = "Inicio
 "
-script = ExtResource("4_aesa6")
 
 [node name="reiniciar" type="Button" parent="VBoxContainer" unique_id=392187589]
 layout_mode = 2
 text = "Reiniciar
 "
-script = ExtResource("4_aesa6")
 
 [node name="SAIR" type="Button" parent="VBoxContainer" unique_id=1953952389]
 layout_mode = 2
 text = "Sair
 "
-script = ExtResource("4_aesa6")
