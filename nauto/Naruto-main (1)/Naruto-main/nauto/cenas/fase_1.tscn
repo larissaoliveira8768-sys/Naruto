@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://gfavvbjjmi8d" path="res://cenas/zabuza.tscn" id="3_82wpy"]
 [ext_resource type="Texture2D" uid="uid://bsfgwu03rbq01" path="res://imagens/chacra.png" id="3_fi7t6"]
 [ext_resource type="FontFile" uid="uid://cpnk32gslu83e" path="res://njnaruto.ttf" id="4_5nwc7"]
+[ext_resource type="Script" uid="uid://cvjic1vd0uexq" path="res://cenas/hud1.gd" id="4_a18bt"]
 [ext_resource type="Texture2D" uid="uid://bocidh187rcwu" path="res://imagens/plataformas/popo.png" id="7_binw8"]
 [ext_resource type="Script" uid="uid://blk5hgvrqvd47" path="res://scripts/portal.gd" id="7_sddlu"]
 [ext_resource type="Texture2D" uid="uid://bt24xrw1o57x2" path="res://imagens/plataformas/eplataforma (1)/01_grama.png" id="8_eefc5"]
@@ -144,6 +145,7 @@ texture = ExtResource("2_binw8")
 metadata/_edit_lock_ = true
 
 [node name="HUD" type="CanvasLayer" parent="BG" unique_id=61808909]
+script = ExtResource("4_a18bt")
 
 [node name="Control" type="Control" parent="BG/HUD" unique_id=1977217986]
 layout_mode = 3
