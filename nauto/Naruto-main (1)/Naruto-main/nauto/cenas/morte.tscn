@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bsnn8hrsmxnp4"]
 
-[ext_resource type="Script" uid="uid://bpn8rdxts4g06" path="res://morte.gd" id="1_31pnd"]
+[ext_resource type="Script" uid="uid://bpn8rdxts4g06" path="res://scripts/morte.gd" id="1_31pnd"]
 [ext_resource type="Shader" uid="uid://m84bgeg37q1" path="res://cenas/blur.gdshader" id="2_ulxen"]
-[ext_resource type="Texture2D" uid="uid://b35g6guksuaia" path="res://fundotelawin.jpg" id="3_o447p"]
+[ext_resource type="Texture2D" uid="uid://b35g6guksuaia" path="res://imagens/fundotelawin.jpg" id="3_o447p"]
 [ext_resource type="Script" uid="uid://20oxxqo8kgog" path="res://scripts/v_box_container.gd" id="4_aesa6"]
 [ext_resource type="FontFile" uid="uid://cpnk32gslu83e" path="res://njnaruto.ttf" id="5_ulxen"]
 

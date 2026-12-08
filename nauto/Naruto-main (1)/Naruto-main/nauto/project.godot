@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 
 Game="*uid://dmungjftonvic"
 Globals="*uid://bhpunrmweutph"
+GameManager="*uid://bge51ho6h10x8"
 
 [display]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b35g6guksuaia"
-path="res://.godot/imported/fundotelawin.jpg-c602de50090fcffc5086f3ef08b5f3f9.ctex"
+path="res://.godot/imported/fundotelawin.jpg-27e45df810e6bb2e77ce525ad1c21b03.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://fundotelawin.jpg"
-dest_files=["res://.godot/imported/fundotelawin.jpg-c602de50090fcffc5086f3ef08b5f3f9.ctex"]
+source_file="res://imagens/fundotelawin.jpg"
+dest_files=["res://.godot/imported/fundotelawin.jpg-27e45df810e6bb2e77ce525ad1c21b03.ctex"]
 
 [params]
 

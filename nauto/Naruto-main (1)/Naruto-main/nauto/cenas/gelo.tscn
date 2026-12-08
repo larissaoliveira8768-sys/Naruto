@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://lbdtwlhibpdx"]
 
-[ext_resource type="Script" uid="uid://dv7jm538yu6jd" path="res://gelo.gd" id="1_xt38s"]
+[ext_resource type="Script" uid="uid://dv7jm538yu6jd" path="res://scripts/gelo.gd" id="1_xt38s"]
 [ext_resource type="Texture2D" uid="uid://i3j8qkrpau02" path="res://imagens/plataformas/eplataforma (1)/07_neve.png" id="2_8w8og"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_86ap7"]
