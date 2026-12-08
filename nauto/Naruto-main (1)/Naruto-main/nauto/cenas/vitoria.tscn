@@ -1,3 +1,70 @@
 [gd_scene format=3 uid="uid://jf6ecih5sisl"]
 
-[node name="Vitoria" type="Node2D" unique_id=1028221965]
+[ext_resource type="Script" uid="uid://dygt7d3gonci5" path="res://cenas/vitoria.gd" id="1_hlhhl"]
+[ext_resource type="Texture2D" uid="uid://doquih6sxq35k" path="res://BackGround/orange.png" id="2_cjyot"]
+
+[sub_resource type="SystemFont" id="SystemFont_lf4dd"]
+
+[node name="Vitoria" type="Control" unique_id=891084479]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_top = 4.0
+offset_right = 1.0
+offset_bottom = 4.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hlhhl")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=644510446]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 0.98800004
+offset_left = -7.0
+offset_top = -15.0
+offset_right = 5.0
+offset_bottom = 2.776001
+texture = ExtResource("2_cjyot")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=301383055]
+layout_mode = 0
+offset_left = 328.0
+offset_top = 343.0
+offset_right = 813.0
+offset_bottom = 481.0
+
+[node name="reniciar" type="Button" parent="VBoxContainer" unique_id=1821127758]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "reiniciar
+"
+
+[node name="Sair" type="Button" parent="VBoxContainer" unique_id=1005872263]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_lf4dd")
+theme_override_font_sizes/font_size = 40
+text = "Sair"
+
+[node name="Titulo" type="Label" parent="." unique_id=1201441681]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -341.0
+offset_top = 123.0
+offset_right = 362.0
+offset_bottom = 260.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 100
+text = "VOCÊ VENCEU!"
+
+[node name="Titulo2" type="Label" parent="." unique_id=1342432153]
+layout_mode = 0
+offset_left = 456.0
+offset_top = 266.0
+offset_right = 646.0
+offset_bottom = 289.0
+text = "Sua jornada foi incrível!"
