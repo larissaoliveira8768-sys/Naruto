@@ -145,11 +145,12 @@ visible = false
 position = Vector2(2, -2)
 shape = SubResource("CapsuleShape2D_xrivr")
 
-[node name="AreadaMorte" type="Area2D" parent="." unique_id=555312364]
+[node name="AreadaMorte" type="Area2D" parent="." unique_id=555312364 groups=["morte", "player"]]
+collision_layer = 8
+collision_mask = 3
 script = ExtResource("7_bvbbl")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AreadaMorte" unique_id=689030082]
-visible = false
 position = Vector2(2123, 716)
 shape = SubResource("RectangleShape2D_xrivr")
 
@@ -213,3 +214,5 @@ size_flags_horizontal = 8
 size_flags_vertical = 0
 theme_override_font_sizes/font_size = 68
 text = "00000"
+
+[connection signal="body_entered" from="AreadaMorte" to="AreadaMorte" method="_on_body_entered"]

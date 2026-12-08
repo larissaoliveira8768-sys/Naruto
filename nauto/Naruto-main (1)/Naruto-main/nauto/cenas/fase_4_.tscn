@@ -1,7 +1,9 @@
 [gd_scene format=4 uid="uid://bpswfhhe8rtpu"]
 
+[ext_resource type="Script" uid="uid://c8o2g623iqx8u" path="res://scripts/fase_base.gd" id="1_1tm7o"]
 [ext_resource type="Texture2D" uid="uid://4vtsvpi7i1ci" path="res://BackGround/fundo neve.png" id="1_tcb0k"]
 [ext_resource type="Script" uid="uid://c3e2ig8e70oc4" path="res://cenas/hud.gd" id="2_s6qta"]
+[ext_resource type="Script" uid="uid://ci4tpjur63fhn" path="res://scripts/areada_morte.gd" id="3_oy7ih"]
 [ext_resource type="Texture2D" uid="uid://bocidh187rcwu" path="res://imagens/plataformas/popo.png" id="3_yfsv5"]
 [ext_resource type="Texture2D" uid="uid://i3j8qkrpau02" path="res://imagens/plataformas/eplataforma (1)/07_neve.png" id="4_n581l"]
 [ext_resource type="PackedScene" uid="uid://jso8mu0k48t0" path="res://prefab/chakra.tscn" id="5_n581l"]
@@ -84,6 +86,7 @@ physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_oy7ih")
 
 [node name="Fase4" type="Node2D" unique_id=1638081486]
+script = ExtResource("1_1tm7o")
 
 [node name="BG" type="TextureRect" parent="." unique_id=599597049]
 offset_left = -211.0
@@ -169,13 +172,15 @@ theme_override_colors/font_color = Color(0.07058824, 0.07058824, 0.07058824, 1)
 theme_override_font_sizes/font_size = 60
 text = "00000"
 
-[node name="Area2D" type="Area2D" parent="." unique_id=1086648674]
+[node name="AreadaMorte" type="Area2D" parent="." unique_id=1086648674 groups=["morte", "player"]]
 position = Vector2(3, 66)
+collision_layer = 8
+collision_mask = 3
+script = ExtResource("3_oy7ih")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=959172866]
-position = Vector2(2149, 682)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AreadaMorte" unique_id=959172866]
+position = Vector2(2140, 651)
 shape = SubResource("RectangleShape2D_86ap7")
-metadata/_edit_lock_ = true
 
 [node name="Barreiras" type="StaticBody2D" parent="." unique_id=1182449112]
 position = Vector2(2149, 682)
@@ -251,3 +256,8 @@ position = Vector2(3800, 473)
 
 [node name="Chakra14" parent="chakra" unique_id=332306318 instance=ExtResource("5_n581l")]
 position = Vector2(4086, 401)
+
+[node name="SpawnPoint" type="Marker2D" parent="." unique_id=52739632]
+position = Vector2(84, 334)
+
+[connection signal="body_entered" from="AreadaMorte" to="AreadaMorte" method="_on_body_entered"]
