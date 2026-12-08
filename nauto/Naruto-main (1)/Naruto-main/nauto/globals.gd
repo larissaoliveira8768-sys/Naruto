@@ -10,4 +10,4 @@ func morrer() -> void:
 	chakra = 0
 	score = 0
 	fase_atual = get_tree().current_scene.scene_file_path
-	get_tree().change_scene_to_file("res://cenas/morte.tscn")
+	get_tree().change_scene_to_file("res://morte.tscn")
