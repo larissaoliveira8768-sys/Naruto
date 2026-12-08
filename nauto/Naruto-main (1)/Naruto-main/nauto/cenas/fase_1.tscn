@@ -189,10 +189,10 @@ layout_mode = 2
 [node name="ChakraIcon" type="TextureRect" parent="HUDD/Control/MarginContainer/RightTopBox/GemContainer" unique_id=1513879874]
 layout_mode = 2
 
-[node name="HUD" type="CanvasLayer" parent="." unique_id=1436925085]
+[node name="HUD" type="CanvasLayer" parent="HUDD" unique_id=1436925085]
 visible = false
 
-[node name="control" type="Control" parent="HUD" unique_id=167997417]
+[node name="control" type="Control" parent="HUDD/HUD" unique_id=167997417]
 z_index = 4
 layout_mode = 3
 anchors_preset = 15
@@ -204,7 +204,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("3_fi7t6")
 
-[node name="conteiner" type="MarginContainer" parent="HUD/control" unique_id=725724188]
+[node name="conteiner" type="MarginContainer" parent="HUDD/HUD/control" unique_id=725724188]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -212,11 +212,11 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="chakras_container" type="HBoxContainer" parent="HUD/control/conteiner" unique_id=1588096741]
+[node name="chakras_container" type="HBoxContainer" parent="HUDD/HUD/control/conteiner" unique_id=1588096741]
 layout_mode = 2
 size_flags_horizontal = 0
 
-[node name="chakras_couter" type="Label" parent="HUD/control/conteiner/chakras_container" unique_id=1852322382]
+[node name="chakras_couter" type="Label" parent="HUDD/HUD/control/conteiner/chakras_container" unique_id=1852322382]
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
@@ -224,11 +224,11 @@ theme_override_colors/font_color = Color(0.07058824, 0.07058824, 0.07058824, 1)
 theme_override_font_sizes/font_size = 63
 text = "000"
 
-[node name="score_conteiner" type="HBoxContainer" parent="HUD/control/conteiner" unique_id=364080648]
+[node name="score_conteiner" type="HBoxContainer" parent="HUDD/HUD/control/conteiner" unique_id=364080648]
 layout_mode = 2
 size_flags_horizontal = 8
 
-[node name="score_label" type="Label" parent="HUD/control/conteiner/score_conteiner" unique_id=1460948019]
+[node name="score_label" type="Label" parent="HUDD/HUD/control/conteiner/score_conteiner" unique_id=1460948019]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 0
@@ -236,7 +236,7 @@ theme_override_colors/font_color = Color(0.07058824, 0.07058824, 0.07058824, 1)
 theme_override_font_sizes/font_size = 63
 text = "score : "
 
-[node name="score_couter" type="Label" parent="HUD/control/conteiner/score_conteiner" unique_id=259042430]
+[node name="score_couter" type="Label" parent="HUDD/HUD/control/conteiner/score_conteiner" unique_id=259042430]
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0

@@ -17,8 +17,14 @@ offset_bottom = 768.0
 texture = ExtResource("1_tcb0k")
 
 [node name="BG3" type="TextureRect" parent="BG" unique_id=717449201]
-layout_mode = 0
-offset_left = 2812.0
-offset_right = 4220.0
-offset_bottom = 768.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.031000001
+anchor_top = 0.049000002
+anchor_right = 0.031000001
+anchor_bottom = 0.049000002
+offset_left = 2768.352
+offset_top = -37.632004
+offset_right = 4176.352
+offset_bottom = 730.368
 texture = ExtResource("1_tcb0k")
