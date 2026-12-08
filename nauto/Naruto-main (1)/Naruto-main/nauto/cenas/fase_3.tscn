@@ -7,6 +7,7 @@
 [ext_resource type="Script" uid="uid://blk5hgvrqvd47" path="res://scripts/portal.gd" id="5_vdipe"]
 [ext_resource type="Texture2D" uid="uid://bocidh187rcwu" path="res://imagens/plataformas/popo.png" id="6_bvbbl"]
 [ext_resource type="Script" uid="uid://ci4tpjur63fhn" path="res://scripts/areada_morte.gd" id="7_bvbbl"]
+[ext_resource type="PackedScene" uid="uid://jso8mu0k48t0" path="res://prefab/chakra.tscn" id="8_jx2hm"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_xrivr"]
 radius = 36.0
@@ -218,5 +219,40 @@ size_flags_horizontal = 8
 size_flags_vertical = 0
 theme_override_font_sizes/font_size = 68
 text = "00000"
+
+[node name="Chakra" type="Node2D" parent="." unique_id=660876914]
+
+[node name="Chakra2" parent="Chakra" unique_id=408337440 instance=ExtResource("8_jx2hm")]
+position = Vector2(401, 461)
+
+[node name="Chakra3" parent="Chakra" unique_id=314663234 instance=ExtResource("8_jx2hm")]
+position = Vector2(644, 472)
+
+[node name="Chakra4" parent="Chakra" unique_id=1904487891 instance=ExtResource("8_jx2hm")]
+position = Vector2(929, 259)
+
+[node name="Chakra5" parent="Chakra" unique_id=1463923629 instance=ExtResource("8_jx2hm")]
+position = Vector2(1319, 261)
+
+[node name="Chakra6" parent="Chakra" unique_id=141011307 instance=ExtResource("8_jx2hm")]
+position = Vector2(1744, 337)
+
+[node name="Chakra7" parent="Chakra" unique_id=1554759825 instance=ExtResource("8_jx2hm")]
+position = Vector2(2193, 334)
+
+[node name="Chakra8" parent="Chakra" unique_id=139126470 instance=ExtResource("8_jx2hm")]
+position = Vector2(2569, 317)
+
+[node name="Chakra9" parent="Chakra" unique_id=149748498 instance=ExtResource("8_jx2hm")]
+position = Vector2(2904, 481)
+
+[node name="Chakra10" parent="Chakra" unique_id=1644046352 instance=ExtResource("8_jx2hm")]
+position = Vector2(3251, 511)
+
+[node name="Chakra11" parent="Chakra" unique_id=587557442 instance=ExtResource("8_jx2hm")]
+position = Vector2(3660, 446)
+
+[node name="Chakra12" parent="Chakra" unique_id=2060177355 instance=ExtResource("8_jx2hm")]
+position = Vector2(3856, 221)
 
 [connection signal="body_entered" from="AreadaMorte" to="AreadaMorte" method="_on_body_entered"]

@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://cex5ckxe5q03j"]
 
+[ext_resource type="Script" uid="uid://dxmmvwjec8c5y" path="res://scripts/tronco.gd" id="1_ey6qj"]
 [ext_resource type="Texture2D" uid="uid://b3s1udr86bik7" path="res://imagens/tronco_spritesheet.png" id="1_ltiyh"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ey6qj"]
@@ -90,13 +91,25 @@ animations = [{
 "texture": SubResource("AtlasTexture_r0fx1")
 }],
 "loop": 1,
-"name": &"default",
+"name": &"rolar",
 "speed": 5.0
 }]
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_0kp72"]
+radius = 30.0
+
 [node name="tronco" type="Area2D" unique_id=784088015]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_ey6qj")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=345262097]
 sprite_frames = SubResource("SpriteFrames_86ap7")
+animation = &"rolar"
+frame_progress = 0.5650777
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=639726264]
+shape = SubResource("CircleShape2D_0kp72")
+disabled = true
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

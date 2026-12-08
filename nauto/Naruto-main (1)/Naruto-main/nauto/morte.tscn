@@ -1,20 +1,34 @@
-[gd_scene format=3 uid="uid://bpe340y2mpgha"]
+[gd_scene format=3 uid="uid://0141rlbnbv45"]
 
 [ext_resource type="Script" uid="uid://bpn8rdxts4g06" path="res://scripts/morte.gd" id="1_6or3w"]
 [ext_resource type="Script" uid="uid://20oxxqo8kgog" path="res://scripts/v_box_container.gd" id="2_0kp72"]
+[ext_resource type="Texture2D" uid="uid://b35g6guksuaia" path="res://fundotelawin.jpg" id="3_k56by"]
+[ext_resource type="FontFile" uid="uid://cpnk32gslu83e" path="res://njnaruto.ttf" id="4_k56by"]
 
 [node name="morte" type="Control" unique_id=1770252146]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -3.0
-offset_top = -109.0
-offset_right = -3.0
-offset_bottom = -109.0
+offset_left = -6.0
+offset_top = -4.0
+offset_right = -6.0
+offset_bottom = -4.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_6or3w")
+
+[node name="BG" type="TextureRect" parent="." unique_id=564818946]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_right = 4.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_k56by")
+expand_mode = 3
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=954778765]
 layout_mode = 0
@@ -23,6 +37,7 @@ offset_top = 366.0
 offset_right = 807.0
 offset_bottom = 467.0
 script = ExtResource("2_0kp72")
+button_font = ExtResource("4_k56by")
 
 [node name="inicio" type="Button" parent="VBoxContainer" unique_id=1265804679]
 layout_mode = 2
@@ -38,15 +53,3 @@ text = "Reiniciar
 layout_mode = 2
 text = "Sair
 "
-
-[node name="BG" type="TextureRect" parent="." unique_id=564818946]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = 4.0
-offset_top = 108.0
-offset_right = 4.0
-offset_bottom = 108.0
-grow_horizontal = 2
-grow_vertical = 2
