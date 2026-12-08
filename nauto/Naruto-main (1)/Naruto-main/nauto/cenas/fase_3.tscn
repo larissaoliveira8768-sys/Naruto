@@ -116,19 +116,23 @@ position = Vector2(98, 439)
 
 [node name="PlataformaTelhado" parent="." unique_id=1644252021 instance=ExtResource("4_y0l7c")]
 position = Vector2(643, 562)
+move_speed = 10.0
 move_horizontal = false
 
 [node name="PlataformaTelhado2" parent="PlataformaTelhado" unique_id=806722123 instance=ExtResource("4_y0l7c")]
 position = Vector2(676, -233)
+move_speed = 10.0
 distance = 242
 
 [node name="PlataformaTelhado3" parent="PlataformaTelhado" unique_id=1674999813 instance=ExtResource("4_y0l7c")]
 position = Vector2(1927, -168)
+move_speed = 10.0
 distance = -144
 move_horizontal = false
 
 [node name="PlataformaTelhado4" parent="PlataformaTelhado" unique_id=1586861494 instance=ExtResource("4_y0l7c")]
 position = Vector2(3013, -17)
+move_speed = 10.0
 distance = 240
 move_horizontal = false
 
