@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bpe340y2mpgha"]
 
-[ext_resource type="Script" uid="uid://bpn8rdxts4g06" path="res://morte.gd" id="1_6or3w"]
+[ext_resource type="Script" uid="uid://bpn8rdxts4g06" path="res://scripts/morte.gd" id="1_6or3w"]
 [ext_resource type="Script" uid="uid://20oxxqo8kgog" path="res://scripts/v_box_container.gd" id="2_0kp72"]
 
 [node name="morte" type="Control" unique_id=1770252146]

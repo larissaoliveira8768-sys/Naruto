@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c8o2g623iqx8u" path="res://scripts/fase_base.gd" id="1_vs23y"]
 [ext_resource type="Texture2D" uid="uid://ce7jg51j3dp0h" path="res://BackGround/baixados (45).jpg" id="2_binw8"]
+[ext_resource type="Script" uid="uid://cvjic1vd0uexq" path="res://cenas/hud1.gd" id="3_5nwc7"]
 [ext_resource type="PackedScene" uid="uid://gfavvbjjmi8d" path="res://cenas/zabuza.tscn" id="3_82wpy"]
 [ext_resource type="Texture2D" uid="uid://bsfgwu03rbq01" path="res://imagens/chacra.png" id="3_fi7t6"]
 [ext_resource type="FontFile" uid="uid://cpnk32gslu83e" path="res://njnaruto.ttf" id="4_5nwc7"]
@@ -139,6 +140,7 @@ texture = ExtResource("2_binw8")
 metadata/_edit_lock_ = true
 
 [node name="HUD" type="CanvasLayer" parent="BG" unique_id=61808909]
+script = ExtResource("3_5nwc7")
 
 [node name="Control" type="Control" parent="BG/HUD" unique_id=1977217986]
 layout_mode = 3
@@ -168,9 +170,11 @@ offset_right = 216.0
 offset_bottom = 187.0
 
 [node name="StatsContainer" type="VBoxContainer" parent="BG/HUD/Control/LeftTopBoxContainer" unique_id=1689040626]
+unique_name_in_owner = true
 layout_mode = 2
 
 [node name="ChakraContainer" type="HBoxContainer" parent="BG/HUD/Control/LeftTopBoxContainer/StatsContainer" unique_id=603539434]
+unique_name_in_owner = true
 layout_mode = 2
 
 [node name="ChakraFoto" type="TextureRect" parent="BG/HUD/Control/LeftTopBoxContainer/StatsContainer/ChakraContainer" unique_id=1281249025]
@@ -180,6 +184,7 @@ size_flags_vertical = 0
 texture = ExtResource("3_fi7t6")
 
 [node name="ChakraLabel" type="Label" parent="BG/HUD/Control/LeftTopBoxContainer/StatsContainer/ChakraContainer/ChakraFoto" unique_id=1590853797]
+unique_name_in_owner = true
 layout_mode = 0
 offset_left = 198.0
 offset_top = 73.0
@@ -190,13 +195,6 @@ label_settings = SubResource("LabelSettings_8imwq")
 
 [node name="zabuza" parent="BG" unique_id=1378488476 instance=ExtResource("3_82wpy")]
 position = Vector2(6734, 545)
-
-[node name="AreadaMorte" type="Area2D" parent="." unique_id=742835641 groups=["morte", "player"]]
-visible = false
-position = Vector2(518, 235)
-collision_layer = 8
-collision_mask = 2
-script = ExtResource("10_llxwe")
 
 [node name="Barreiras" type="StaticBody2D" parent="." unique_id=1016794855]
 visible = false
@@ -215,6 +213,13 @@ shape = SubResource("RectangleShape2D_8imwq")
 visible = false
 position = Vector2(3411.5, 640.5)
 shape = SubResource("RectangleShape2D_es2mj")
+
+[node name="AreadaMorte" type="Area2D" parent="Barreiras" unique_id=742835641 groups=["morte", "player"]]
+visible = false
+position = Vector2(518, 235)
+collision_layer = 8
+collision_mask = 2
+script = ExtResource("10_llxwe")
 
 [node name="portal" type="Area2D" parent="." unique_id=491110701]
 position = Vector2(510, 216)
@@ -389,5 +394,5 @@ position = Vector2(-3888, 160)
 [node name="SpawnPoint" type="Marker2D" parent="." unique_id=59031414]
 position = Vector2(33, 383)
 
-[connection signal="body_entered" from="AreadaMorte" to="AreadaMorte" method="_on_body_entered"]
+[connection signal="body_entered" from="Barreiras/AreadaMorte" to="Barreiras/AreadaMorte" method="_on_body_entered"]
 [connection signal="body_entered" from="portal" to="portal" method="_on_body_entered"]
