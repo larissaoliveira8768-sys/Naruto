@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://c8o2g623iqx8u" path="res://scripts/fase_base.gd" id="1_tjp80"]
 [ext_resource type="Texture2D" uid="uid://dvy65piv8kaxp" path="res://imagens/plataformas/eplataforma (1)/06_deserto.png" id="2_4jcac"]
 [ext_resource type="Texture2D" uid="uid://eqvyw8gsidnf" path="res://imagens/deserto.jpg" id="2_gb066"]
+[ext_resource type="PackedScene" uid="uid://c1fmuyewekumw" path="res://cenas/shuriken.tscn" id="2_mvxq3"]
 [ext_resource type="PackedScene" uid="uid://bac4l8twv8gdo" path="res://cenas/plataforma_deserto.tscn" id="4_jqqf5"]
 [ext_resource type="Script" uid="uid://blk5hgvrqvd47" path="res://scripts/portal.gd" id="5_fpkrg"]
 [ext_resource type="Texture2D" uid="uid://bocidh187rcwu" path="res://imagens/plataformas/popo.png" id="6_jgmlh"]
@@ -86,6 +87,7 @@ size = Vector2(150, 889)
 script = ExtResource("1_tjp80")
 limite_direita = 4222
 limite_baixo = 760
+shuriken_scene = ExtResource("2_mvxq3")
 
 [node name="BG" type="TextureRect" parent="." unique_id=2050169906]
 offset_left = -81.0
@@ -248,4 +250,17 @@ shape = SubResource("RectangleShape2D_es2mj")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=66128620]
 
+[node name="ShurikenTimer" type="Timer" parent="." unique_id=1670508361]
+wait_time = 3.0
+autostart = true
+
+[node name="SpawnShuriken" type="Node2D" parent="." unique_id=36995550]
+
+[node name="Spawn1" type="Marker2D" parent="SpawnShuriken" unique_id=1575228805]
+position = Vector2(1794, 470)
+
+[node name="Spawn2" type="Marker2D" parent="SpawnShuriken" unique_id=346387558]
+position = Vector2(3116, 373)
+
 [connection signal="body_entered" from="AreadaMorte" to="AreadaMorte" method="_on_body_entered"]
+[connection signal="timeout" from="ShurikenTimer" to="." method="_on_shuriken_timer_timeout"]

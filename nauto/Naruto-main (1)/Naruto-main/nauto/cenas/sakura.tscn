@@ -26,13 +26,13 @@ region = Rect2(153, 0, 68, 66)
 atlas = ExtResource("2_4s57a")
 region = Rect2(243, 0, 74, 66)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_nn5ap"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_073tj"]
 atlas = ExtResource("3_4s57a")
-region = Rect2(0, 0, 33, 73)
+region = Rect2(0, 1, 33, 71)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_enklt"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_4s57a"]
 atlas = ExtResource("3_4s57a")
-region = Rect2(82, 0, 33, 73)
+region = Rect2(82, 1, 33, 71)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_sk73x"]
 atlas = ExtResource("4_ov0b3")
@@ -83,10 +83,10 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_nn5ap")
+"texture": SubResource("AtlasTexture_073tj")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_enklt")
+"texture": SubResource("AtlasTexture_4s57a")
 }],
 "loop": 1,
 "name": &"idle",
@@ -132,17 +132,15 @@ collision_layer = 2
 script = ExtResource("1_5e7eh")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=906294035]
-visible = false
 shape = SubResource("CapsuleShape2D_es2mj")
 debug_color = Color(0, 0.6, 0.69803923, 0.05882353)
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=872401301]
 texture_filter = 1
+position = Vector2(0, 7)
 sprite_frames = SubResource("SpriteFrames_xrivr")
-animation = &"dead"
+animation = &"idle"
 autoplay = "idle"
-frame = 3
-frame_progress = 1.0
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1153774100]
 zoom = Vector2(2.2, 2.2)
