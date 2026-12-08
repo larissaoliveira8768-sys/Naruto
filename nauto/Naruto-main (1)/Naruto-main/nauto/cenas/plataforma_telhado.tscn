@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cdemhtfp1yrio"]
+
+[ext_resource type="Script" uid="uid://bnsum7ro04hub" path="res://scripts/moving_plataform.gd" id="1_1ax31"]
+[ext_resource type="Texture2D" uid="uid://d0pvppfeeeoih" path="res://imagens/plataformas/eplataforma (1)/plataforma-telhado.png" id="2_gjmhh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xrivr"]
+size = Vector2(93, 20)
+
+[node name="PlataformaTelhado" type="Node2D" unique_id=1644252021]
+script = ExtResource("1_1ax31")
+
+[node name="platform" type="AnimatableBody2D" parent="." unique_id=769188274]
+
+[node name="Sprite2D" type="Sprite2D" parent="platform" unique_id=688787406]
+texture = ExtResource("2_gjmhh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform" unique_id=783187412]
+visible = false
+position = Vector2(1.5, 0)
+shape = SubResource("RectangleShape2D_xrivr")

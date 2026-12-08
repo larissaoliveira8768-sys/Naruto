@@ -9,12 +9,12 @@ size = Vector2(91, 20)
 [node name="PlataformaDeserto" type="Node2D" unique_id=148160347]
 script = ExtResource("1_eiyjd")
 
-[node name="plataforma" type="AnimatableBody2D" parent="." unique_id=4015772]
+[node name="platform" type="AnimatableBody2D" parent="." unique_id=4015772]
 
-[node name="Sprite2D" type="Sprite2D" parent="plataforma" unique_id=139479470]
+[node name="Sprite2D" type="Sprite2D" parent="platform" unique_id=139479470]
 texture = ExtResource("2_j5w61")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="plataforma" unique_id=1507075211]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform" unique_id=1507075211]
 visible = false
 position = Vector2(-2, -1)
 shape = SubResource("RectangleShape2D_xrivr")

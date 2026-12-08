@@ -1,5 +1,10 @@
 extends Node2D
 
+@export var limite_esquerda := 0
+@export var limite_direita := 3000
+@export var limite_cima := 0
+@export var limite_baixo := 648
+
 func _ready() -> void:
 	var caminho := "res://cenas/naruto.tscn"
 	if Game.personagem_escolhido == "sakura":
@@ -8,3 +13,12 @@ func _ready() -> void:
 	var jogador = load(caminho).instantiate()
 	jogador.global_position = $SpawnPoint.global_position
 	add_child(jogador)
+
+	var cam := jogador.get_node_or_null("Camera2D") as Camera2D
+	if cam:
+		cam.limit_left = limite_esquerda
+		cam.limit_right = limite_direita
+		cam.limit_top = limite_cima
+		cam.limit_bottom = limite_baixo
+	else:
+		push_warning("Camera2D não encontrada no jogador!")
