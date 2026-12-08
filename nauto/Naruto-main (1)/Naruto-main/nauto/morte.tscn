@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bpn8rdxts4g06" path="res://morte.gd" id="1_6or3w"]
 [ext_resource type="Script" uid="uid://20oxxqo8kgog" path="res://scripts/v_box_container.gd" id="2_0kp72"]
 [ext_resource type="Texture2D" uid="uid://b35g6guksuaia" path="res://fundotelawin.jpg" id="3_k56by"]
+[ext_resource type="FontFile" uid="uid://cpnk32gslu83e" path="res://njnaruto.ttf" id="4_k56by"]
 
 [node name="morte" type="Control" unique_id=1770252146]
 layout_mode = 3
@@ -38,6 +39,8 @@ offset_top = 366.0
 offset_right = 807.0
 offset_bottom = 467.0
 script = ExtResource("2_0kp72")
+button_font = ExtResource("4_k56by")
+glow_color = Color(0.7475538, 0.48246592, 0.060782157, 1)
 
 [node name="inicio" type="Button" parent="VBoxContainer" unique_id=1265804679]
 layout_mode = 2
