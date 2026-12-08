@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://c1fmuyewekumw"]
+
+[ext_resource type="Script" uid="uid://c6sqced22t3uc" path="res://scripts/shuriken.gd" id="1_lwahu"]
+[ext_resource type="Texture2D" uid="uid://6mp0k4tp601" path="res://imagens/shuriken.png" id="2_vv2q8"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3nguh"]
+atlas = ExtResource("2_vv2q8")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nvq4n"]
+atlas = ExtResource("2_vv2q8")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sa57v"]
+atlas = ExtResource("2_vv2q8")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yydtw"]
+atlas = ExtResource("2_vv2q8")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bhrb1"]
+atlas = ExtResource("2_vv2q8")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sxax8"]
+atlas = ExtResource("2_vv2q8")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fu6ae"]
+atlas = ExtResource("2_vv2q8")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b3bu4"]
+atlas = ExtResource("2_vv2q8")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_86ap7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3nguh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nvq4n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sa57v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yydtw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bhrb1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sxax8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fu6ae")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b3bu4")
+}],
+"loop": 1,
+"name": &"girar",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8imwq"]
+radius = 16.0
+
+[node name="shuriken" type="Area2D" unique_id=315948946]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_lwahu")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=469845521]
+sprite_frames = SubResource("SpriteFrames_86ap7")
+animation = &"girar"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1263791080]
+shape = SubResource("CircleShape2D_8imwq")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
