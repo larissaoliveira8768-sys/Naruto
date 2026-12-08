@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bsfgwu03rbq01"
-path="res://.godot/imported/chacra.png-286e317ced4090c939d8e9674adffecd.ctex"
+path="res://.godot/imported/chacra.png-88c0277aa8d5e817dc250c54e73e80f9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://chacra.png"
-dest_files=["res://.godot/imported/chacra.png-286e317ced4090c939d8e9674adffecd.ctex"]
+source_file="res://imagens/chacra.png"
+dest_files=["res://.godot/imported/chacra.png-88c0277aa8d5e817dc250c54e73e80f9.ctex"]
 
 [params]
 

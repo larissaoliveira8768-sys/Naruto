@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://jso8mu0k48t0"]
 
 [ext_resource type="Script" uid="uid://cmaa48qm0dehb" path="res://scripts/chakra.gd" id="1_bewfi"]
-[ext_resource type="Texture2D" uid="uid://bsfgwu03rbq01" path="res://chacra.png" id="2_g6sms"]
+[ext_resource type="Texture2D" uid="uid://bsfgwu03rbq01" path="res://imagens/chacra.png" id="2_g6sms"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_es2mj"]
 radius = 13.038404

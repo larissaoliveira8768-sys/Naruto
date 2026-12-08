@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://b0j6nlb1q2xlv" path="res://scripts/menu.gd" id="1_nbnbt"]
 [ext_resource type="Texture2D" uid="uid://byyd22uo1vfr4" path="res://BackGround/96267.jpg" id="2_hsu4v"]
 [ext_resource type="VideoStream" uid="uid://duxnubfkohr0g" path="res://dfv9nvl-f30a6aed-74e5-4378-8cee-ac16fa1e3a88.ogv" id="4_qygre"]
-[ext_resource type="Script" uid="uid://20oxxqo8kgog" path="res://cenas/v_box_container.gd" id="6_6l0hd"]
+[ext_resource type="Script" uid="uid://20oxxqo8kgog" path="res://scripts/v_box_container.gd" id="6_6l0hd"]
 [ext_resource type="FontFile" uid="uid://cpnk32gslu83e" path="res://njnaruto.ttf" id="7_qcnrj"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_es2mj"]

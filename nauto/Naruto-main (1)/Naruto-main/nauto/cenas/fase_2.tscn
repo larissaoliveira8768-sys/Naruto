@@ -8,7 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://bocidh187rcwu" path="res://imagens/plataformas/popo.png" id="6_jgmlh"]
 [ext_resource type="Script" uid="uid://ci4tpjur63fhn" path="res://scripts/areada_morte.gd" id="7_jgmlh"]
 [ext_resource type="PackedScene" uid="uid://jso8mu0k48t0" path="res://prefab/chakra.tscn" id="8_snhlp"]
-[ext_resource type="Script" uid="uid://dlkluu0benvls" path="res://cenas/control.gd" id="9_gb066"]
+[ext_resource type="Script" uid="uid://dlkluu0benvls" path="res://scripts/control.gd" id="9_gb066"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_xrivr"]
 radius = 24.0
@@ -89,6 +89,7 @@ limite_baixo = 760
 
 [node name="BG" type="TextureRect" parent="." unique_id=2050169906]
 offset_left = -141.0
+offset_top = -198.0
 offset_right = 1408.0
 offset_bottom = 853.0
 texture = ExtResource("1_a1c62")
@@ -98,15 +99,16 @@ metadata/_edit_lock_ = true
 layout_mode = 0
 offset_left = 1407.0
 offset_right = 2815.0
-offset_bottom = 865.0
+offset_bottom = 1053.0
 texture = ExtResource("1_a1c62")
 metadata/_edit_lock_ = true
 
 [node name="BG3" type="TextureRect" parent="BG" unique_id=1045141633]
 layout_mode = 0
 offset_left = 2812.0
+offset_top = -72.0
 offset_right = 4747.0
-offset_bottom = 868.0
+offset_bottom = 1069.0
 texture = ExtResource("1_a1c62")
 metadata/_edit_lock_ = true
 
@@ -191,6 +193,10 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = -3.0
+offset_top = 16.0
+offset_right = -3.0
+offset_bottom = -91.0
 grow_horizontal = 2
 grow_vertical = 2
 

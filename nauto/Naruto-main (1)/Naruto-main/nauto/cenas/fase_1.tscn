@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://c8o2g623iqx8u" path="res://scripts/fase_base.gd" id="1_vs23y"]
 [ext_resource type="Texture2D" uid="uid://ce7jg51j3dp0h" path="res://BackGround/baixados (45).jpg" id="2_binw8"]
 [ext_resource type="PackedScene" uid="uid://gfavvbjjmi8d" path="res://cenas/zabuza.tscn" id="3_82wpy"]
-[ext_resource type="Script" uid="uid://daly66p6xhwr8" path="res://cenas/hud_manager.gd" id="3_fi7t6"]
+[ext_resource type="Script" uid="uid://daly66p6xhwr8" path="res://scripts/hud_manager.gd" id="3_fi7t6"]
 [ext_resource type="Texture2D" uid="uid://bocidh187rcwu" path="res://imagens/plataformas/popo.png" id="7_binw8"]
 [ext_resource type="Script" uid="uid://blk5hgvrqvd47" path="res://scripts/portal.gd" id="7_sddlu"]
 [ext_resource type="Texture2D" uid="uid://bt24xrw1o57x2" path="res://imagens/plataformas/eplataforma (1)/01_grama.png" id="8_eefc5"]

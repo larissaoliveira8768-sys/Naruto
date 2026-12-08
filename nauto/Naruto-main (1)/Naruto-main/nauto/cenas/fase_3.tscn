@@ -80,7 +80,7 @@ physics_layer_0/collision_mask = 3
 sources/0 = SubResource("TileSetAtlasSource_y0l7c")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_es2mj"]
-size = Vector2(178, 785)
+size = Vector2(178, 1053.5)
 
 [node name="Fase3" type="Node2D" unique_id=82736265]
 script = ExtResource("1_5fwak")
@@ -89,6 +89,7 @@ limite_baixo = 760
 
 [node name="BG" type="TextureRect" parent="." unique_id=2135738887]
 offset_left = -111.0
+offset_top = -157.0
 offset_right = 1408.0
 offset_bottom = 829.0
 texture = ExtResource("2_jrei3")
@@ -98,7 +99,7 @@ metadata/_edit_lock_ = true
 layout_mode = 0
 offset_left = 1408.0
 offset_right = 2816.0
-offset_bottom = 840.0
+offset_bottom = 997.0
 texture = ExtResource("2_jrei3")
 metadata/_edit_lock_ = true
 
@@ -106,7 +107,7 @@ metadata/_edit_lock_ = true
 layout_mode = 0
 offset_left = 2815.0
 offset_right = 4690.0
-offset_bottom = 840.0
+offset_bottom = 1006.0
 texture = ExtResource("2_jrei3")
 metadata/_edit_lock_ = true
 
@@ -161,11 +162,11 @@ tile_set = SubResource("TileSet_xrivr")
 [node name="Barreira" type="StaticBody2D" parent="." unique_id=166032303]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Barreira" unique_id=868718022]
-position = Vector2(-164.875, 376.5)
+position = Vector2(-164.875, 351.75)
 shape = SubResource("RectangleShape2D_es2mj")
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="Barreira" unique_id=707037146]
-position = Vector2(4354, 386)
+position = Vector2(4354, 346)
 shape = SubResource("RectangleShape2D_es2mj")
 
 [node name="HUD" type="CanvasLayer" parent="." unique_id=1627486411]
