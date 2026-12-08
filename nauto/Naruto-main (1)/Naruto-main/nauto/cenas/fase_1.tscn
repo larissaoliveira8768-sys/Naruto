@@ -1,7 +1,6 @@
 [gd_scene format=4 uid="uid://dvsbdbqs4d8bi"]
 
-[ext_resource type="Script" uid="uid://c8o2g623iqx8u" path="res://scripts/fase_1.gd" id="1_vs23y"]
-[ext_resource type="PackedScene" uid="uid://1y7c0qes18cf" path="res://cenas/player.tscn" id="2_82wpy"]
+[ext_resource type="Script" uid="uid://c8o2g623iqx8u" path="res://scripts/fase_base.gd" id="1_vs23y"]
 [ext_resource type="Texture2D" uid="uid://ce7jg51j3dp0h" path="res://BackGround/baixados (45).jpg" id="2_binw8"]
 [ext_resource type="PackedScene" uid="uid://gfavvbjjmi8d" path="res://cenas/zabuza.tscn" id="3_82wpy"]
 [ext_resource type="Script" uid="uid://daly66p6xhwr8" path="res://cenas/hud_manager.gd" id="3_fi7t6"]
@@ -243,9 +242,6 @@ theme_override_colors/font_color = Color(0.07058824, 0.07058824, 0.07058824, 1)
 theme_override_font_sizes/font_size = 63
 text = "00000"
 
-[node name="player" parent="." unique_id=88221611 instance=ExtResource("2_82wpy")]
-position = Vector2(68, 227)
-
 [node name="zabuza" parent="." unique_id=1378488476 instance=ExtResource("3_82wpy")]
 position = Vector2(6719, 524)
 
@@ -279,7 +275,7 @@ position = Vector2(3411.5, 640.5)
 shape = SubResource("RectangleShape2D_es2mj")
 
 [node name="portal" type="Area2D" parent="." unique_id=491110701]
-position = Vector2(528, 235)
+position = Vector2(510, 216)
 collision_mask = 2
 script = ExtResource("7_sddlu")
 proxima_fase = "uid://bcurtv6iuflwh"
@@ -288,7 +284,6 @@ proxima_fase = "uid://bcurtv6iuflwh"
 position = Vector2(6271, 239)
 scale = Vector2(0.8396684, 0.8921516)
 texture = ExtResource("7_binw8")
-metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="portal" unique_id=1564244008]
 visible = false
@@ -296,7 +291,6 @@ light_mask = 2
 position = Vector2(6275, 246)
 scale = Vector2(0.99999994, 0.99999994)
 shape = SubResource("CapsuleShape2D_binw8")
-metadata/_edit_lock_ = true
 
 [node name="Tile" type="Node2D" parent="." unique_id=244923250]
 
@@ -450,6 +444,9 @@ position = Vector2(-3774, 74)
 
 [node name="Chakra31" parent="Chakras" unique_id=839142152 instance=ExtResource("10_fi7t6")]
 position = Vector2(-3888, 160)
+
+[node name="SpawnPoint" type="Marker2D" parent="." unique_id=59031414]
+position = Vector2(33, 383)
 
 [connection signal="body_entered" from="AreadaMorte" to="AreadaMorte" method="_on_body_entered"]
 [connection signal="body_entered" from="portal" to="portal" method="_on_body_entered"]

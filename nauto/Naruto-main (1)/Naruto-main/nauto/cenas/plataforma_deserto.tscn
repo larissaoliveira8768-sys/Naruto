@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bac4l8twv8gdo"]
+
+[ext_resource type="Script" uid="uid://bnsum7ro04hub" path="res://scripts/moving_plataform.gd" id="1_eiyjd"]
+[ext_resource type="Texture2D" uid="uid://criumgccm4ban" path="res://imagens/plataformas/eplataforma (1)/plataforma-deserto.png" id="2_j5w61"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xrivr"]
+size = Vector2(91, 20)
+
+[node name="PlataformaDeserto" type="Node2D" unique_id=148160347]
+script = ExtResource("1_eiyjd")
+
+[node name="plataforma" type="AnimatableBody2D" parent="." unique_id=4015772]
+
+[node name="Sprite2D" type="Sprite2D" parent="plataforma" unique_id=139479470]
+texture = ExtResource("2_j5w61")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="plataforma" unique_id=1507075211]
+visible = false
+position = Vector2(-2, -1)
+shape = SubResource("RectangleShape2D_xrivr")
