@@ -163,7 +163,7 @@ shape = SubResource("RectangleShape2D_xrivr")
 [node name="Chakra" type="Node2D" parent="." unique_id=502946870]
 
 [node name="Chakra" parent="Chakra" unique_id=408337440 instance=ExtResource("8_snhlp")]
-position = Vector2(1056, 207)
+position = Vector2(1098, 195)
 
 [node name="Chakra5" parent="Chakra" unique_id=1932247967 instance=ExtResource("8_snhlp")]
 position = Vector2(3937, 143)
