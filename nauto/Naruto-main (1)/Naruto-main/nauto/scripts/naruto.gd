@@ -112,9 +112,7 @@ func _on_hitbox_area_entered(area: Area2D) -> void:
 		
 
 func _on_reload_timer_timeout() -> void:
-	Globals.chakra = 0
-	Globals.score = 0
-	get_tree().reload_current_scene()
+	Globals.morrer()
 
 signal chakra_atualizado(valor)
 
