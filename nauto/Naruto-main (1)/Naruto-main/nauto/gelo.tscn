@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://lbdtwlhibpdx"]
+
+[ext_resource type="Script" uid="uid://dv7jm538yu6jd" path="res://gelo.gd" id="1_xt38s"]
+[ext_resource type="Texture2D" uid="uid://i3j8qkrpau02" path="res://imagens/plataformas/eplataforma (1)/07_neve.png" id="2_8w8og"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_86ap7"]
+size = Vector2(89, 24)
+
+[node name="gelo" type="Node2D" unique_id=40252746]
+script = ExtResource("1_xt38s")
+
+[node name="AnimatableBody2D" type="AnimatableBody2D" parent="." unique_id=564996335]
+
+[node name="Sprite2D" type="Sprite2D" parent="AnimatableBody2D" unique_id=2038056333]
+texture = ExtResource("2_8w8og")
+region_enabled = true
+region_rect = Rect2(-1, 65.5, 97, 24)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatableBody2D" unique_id=1408538528]
+position = Vector2(-2.5, -2)
+shape = SubResource("RectangleShape2D_86ap7")
