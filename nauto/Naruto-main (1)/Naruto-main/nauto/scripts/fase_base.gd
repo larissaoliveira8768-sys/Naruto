@@ -4,6 +4,8 @@ extends Node2D
 @export var limite_direita := 3000
 @export var limite_cima := 0
 @export var limite_baixo := 648
+@export var shuriken_scene: PackedScene
+
 
 func _ready() -> void:
 	var caminho := "res://cenas/naruto.tscn"
@@ -22,3 +24,13 @@ func _ready() -> void:
 		cam.limit_bottom = limite_baixo
 	else:
 		push_warning("Camera2D não encontrada no jogador!")
+
+
+func _on_shuriken_timer_timeout() -> void:
+	if shuriken_scene == null:
+		return
+
+	for ponto in $SpawnShuriken.get_children():
+		var s = shuriken_scene.instantiate()
+		s.global_position = ponto.global_position
+		add_child(s)
