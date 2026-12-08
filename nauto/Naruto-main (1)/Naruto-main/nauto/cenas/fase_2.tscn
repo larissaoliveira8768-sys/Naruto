@@ -1,8 +1,8 @@
 [gd_scene format=4 uid="uid://bcurtv6iuflwh"]
 
-[ext_resource type="Texture2D" uid="uid://cdkmvgh58kjfc" path="res://BackGround/fundo.png" id="1_a1c62"]
 [ext_resource type="Script" uid="uid://c8o2g623iqx8u" path="res://scripts/fase_base.gd" id="1_tjp80"]
 [ext_resource type="Texture2D" uid="uid://dvy65piv8kaxp" path="res://imagens/plataformas/eplataforma (1)/06_deserto.png" id="2_4jcac"]
+[ext_resource type="Texture2D" uid="uid://eqvyw8gsidnf" path="res://imagens/deserto.jpg" id="2_gb066"]
 [ext_resource type="PackedScene" uid="uid://bac4l8twv8gdo" path="res://cenas/plataforma_deserto.tscn" id="4_jqqf5"]
 [ext_resource type="Script" uid="uid://blk5hgvrqvd47" path="res://scripts/portal.gd" id="5_fpkrg"]
 [ext_resource type="Texture2D" uid="uid://bocidh187rcwu" path="res://imagens/plataformas/popo.png" id="6_jgmlh"]
@@ -88,28 +88,27 @@ limite_direita = 4222
 limite_baixo = 760
 
 [node name="BG" type="TextureRect" parent="." unique_id=2050169906]
-offset_left = -141.0
+offset_left = -81.0
 offset_top = -198.0
-offset_right = 1408.0
+offset_right = 1468.0
 offset_bottom = 853.0
-texture = ExtResource("1_a1c62")
+texture = ExtResource("2_gb066")
 metadata/_edit_lock_ = true
 
 [node name="BG2" type="TextureRect" parent="BG" unique_id=669104784]
 layout_mode = 0
-offset_left = 1407.0
-offset_right = 2815.0
+offset_left = 1546.0
+offset_right = 2954.0
 offset_bottom = 1053.0
-texture = ExtResource("1_a1c62")
+texture = ExtResource("2_gb066")
 metadata/_edit_lock_ = true
 
-[node name="BG3" type="TextureRect" parent="BG" unique_id=1045141633]
+[node name="BG3" type="TextureRect" parent="BG" unique_id=1974426825]
 layout_mode = 0
-offset_left = 2812.0
-offset_top = -72.0
-offset_right = 4747.0
-offset_bottom = 1069.0
-texture = ExtResource("1_a1c62")
+offset_left = 2953.0
+offset_right = 4361.0
+offset_bottom = 1053.0
+texture = ExtResource("2_gb066")
 metadata/_edit_lock_ = true
 
 [node name="SpawnPoint" type="Marker2D" parent="." unique_id=1165722169]
@@ -117,19 +116,23 @@ position = Vector2(17, 176)
 
 [node name="PlataformaDeserto" parent="." unique_id=148160347 instance=ExtResource("4_jqqf5")]
 position = Vector2(796, 300)
+move_speed = 10.0
 distance = 128
 
 [node name="PlataformaDeserto2" parent="PlataformaDeserto" unique_id=580902353 instance=ExtResource("4_jqqf5")]
 position = Vector2(563, 31)
+move_speed = 10.0
 distance = 171
 move_horizontal = false
 
 [node name="PlataformaDeserto3" parent="PlataformaDeserto" unique_id=2045839932 instance=ExtResource("4_jqqf5")]
 position = Vector2(1214, 234)
+move_speed = 10.0
 distance = 352
 
 [node name="PlataformaDeserto4" parent="PlataformaDeserto" unique_id=1501498092 instance=ExtResource("4_jqqf5")]
 position = Vector2(2630, 155)
+move_speed = 10.0
 move_horizontal = false
 
 [node name="portal" type="Area2D" parent="." unique_id=1821344438]
@@ -242,5 +245,7 @@ shape = SubResource("RectangleShape2D_es2mj")
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="barreiras" unique_id=954447710]
 position = Vector2(4641, 418.5)
 shape = SubResource("RectangleShape2D_es2mj")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=66128620]
 
 [connection signal="body_entered" from="AreadaMorte" to="AreadaMorte" method="_on_body_entered"]
