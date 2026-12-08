@@ -4,8 +4,9 @@
 [ext_resource type="Shader" uid="uid://m84bgeg37q1" path="res://cenas/blur.gdshader" id="2_ulxen"]
 [ext_resource type="Texture2D" uid="uid://b35g6guksuaia" path="res://fundotelawin.jpg" id="3_o447p"]
 [ext_resource type="Script" uid="uid://20oxxqo8kgog" path="res://scripts/v_box_container.gd" id="4_aesa6"]
+[ext_resource type="FontFile" uid="uid://cpnk32gslu83e" path="res://njnaruto.ttf" id="5_ulxen"]
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_31pnd"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_o447p"]
 shader = ExtResource("2_ulxen")
 shader_parameter/blur_radius = 6.0
 shader_parameter/dark_amount = 0.25
@@ -24,7 +25,7 @@ grow_vertical = 2
 script = ExtResource("1_31pnd")
 
 [node name="BG" type="TextureRect" parent="." unique_id=564818946]
-material = SubResource("ShaderMaterial_31pnd")
+material = SubResource("ShaderMaterial_o447p")
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -46,6 +47,11 @@ script = ExtResource("4_aesa6")
 layout_mode = 2
 text = "Inicio
 "
+<<<<<<< HEAD
+=======
+script = ExtResource("4_aesa6")
+button_font = ExtResource("5_ulxen")
+>>>>>>> 10752ff2ab51041f87b541569a37cf2d8d5e116e
 
 [node name="reiniciar" type="Button" parent="VBoxContainer" unique_id=392187589]
 layout_mode = 2
