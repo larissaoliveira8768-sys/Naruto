@@ -3,7 +3,8 @@
 [ext_resource type="Script" uid="uid://c8o2g623iqx8u" path="res://scripts/fase_base.gd" id="1_vs23y"]
 [ext_resource type="Texture2D" uid="uid://ce7jg51j3dp0h" path="res://BackGround/baixados (45).jpg" id="2_binw8"]
 [ext_resource type="PackedScene" uid="uid://gfavvbjjmi8d" path="res://cenas/zabuza.tscn" id="3_82wpy"]
-[ext_resource type="Script" uid="uid://daly66p6xhwr8" path="res://scripts/hud_manager.gd" id="3_fi7t6"]
+[ext_resource type="Texture2D" uid="uid://bsfgwu03rbq01" path="res://imagens/chacra.png" id="3_fi7t6"]
+[ext_resource type="FontFile" uid="uid://cpnk32gslu83e" path="res://njnaruto.ttf" id="4_5nwc7"]
 [ext_resource type="Texture2D" uid="uid://bocidh187rcwu" path="res://imagens/plataformas/popo.png" id="7_binw8"]
 [ext_resource type="Script" uid="uid://blk5hgvrqvd47" path="res://scripts/portal.gd" id="7_sddlu"]
 [ext_resource type="Texture2D" uid="uid://bt24xrw1o57x2" path="res://imagens/plataformas/eplataforma (1)/01_grama.png" id="8_eefc5"]
@@ -11,8 +12,11 @@
 [ext_resource type="PackedScene" uid="uid://jso8mu0k48t0" path="res://prefab/chakra.tscn" id="10_fi7t6"]
 [ext_resource type="Script" uid="uid://ci4tpjur63fhn" path="res://scripts/areada_morte.gd" id="10_llxwe"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_86ap7"]
-size = Vector2(6920.75, 12)
+[sub_resource type="LabelSettings" id="LabelSettings_8imwq"]
+font = ExtResource("4_5nwc7")
+font_size = 35
+outline_size = 5
+outline_color = Color(0, 0, 0, 1)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_475nj"]
 size = Vector2(23, 859.84375)
@@ -116,15 +120,6 @@ offset_bottom = 879.0
 texture = ExtResource("2_binw8")
 metadata/_edit_lock_ = true
 
-[node name="BG3" type="TextureRect" parent="BG" unique_id=1175045888]
-layout_mode = 0
-offset_left = 3546.0
-offset_top = 11.0
-offset_right = 5628.0
-offset_bottom = 889.0
-texture = ExtResource("2_binw8")
-metadata/_edit_lock_ = true
-
 [node name="BG4" type="TextureRect" parent="BG" unique_id=1145021651]
 layout_mode = 0
 offset_left = 5194.0
@@ -134,118 +129,67 @@ offset_bottom = 885.0
 texture = ExtResource("2_binw8")
 metadata/_edit_lock_ = true
 
-[node name="HUDD" type="CanvasLayer" parent="." unique_id=656171871]
-
-[node name="Control" type="Control" parent="HUDD" unique_id=2071608921]
-layout_mode = 3
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="MarginContainer" type="MarginContainer" parent="HUDD/Control" unique_id=1911762518]
+[node name="BG3" type="TextureRect" parent="BG" unique_id=1175045888]
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_left = 3546.0
+offset_top = 11.0
+offset_right = 5628.0
+offset_bottom = 889.0
+texture = ExtResource("2_binw8")
+metadata/_edit_lock_ = true
 
-[node name="LeftTopBox" type="HBoxContainer" parent="HUDD/Control/MarginContainer" unique_id=113208949]
-layout_mode = 2
+[node name="HUD" type="CanvasLayer" parent="BG" unique_id=61808909]
 
-[node name="StatsContainer" type="VBoxContainer" parent="HUDD/Control/MarginContainer/LeftTopBox" unique_id=795895499]
-layout_mode = 2
-
-[node name="LifeContainer" type="HBoxContainer" parent="HUDD/Control/MarginContainer/LeftTopBox/StatsContainer" unique_id=2005334214]
-layout_mode = 2
-
-[node name="PlayerLife" type="TextureRect" parent="HUDD/Control/MarginContainer/LeftTopBox/StatsContainer/LifeContainer" unique_id=1089255985]
-layout_mode = 2
-
-[node name="HeartsContainer" type="HBoxContainer" parent="HUDD/Control/MarginContainer/LeftTopBox/StatsContainer/LifeContainer" unique_id=1885541423]
-layout_mode = 2
-
-[node name="ScoreContainer" type="HBoxContainer" parent="HUDD/Control/MarginContainer/LeftTopBox/StatsContainer/LifeContainer" unique_id=1917273576]
-layout_mode = 2
-
-[node name="ScoreLabel" type="Label" parent="HUDD/Control/MarginContainer/LeftTopBox/StatsContainer/LifeContainer/ScoreContainer" unique_id=1993329473]
-layout_mode = 2
-
-[node name="RightTopBox" type="VBoxContainer" parent="HUDD/Control/MarginContainer" unique_id=227129035]
-layout_mode = 2
-
-[node name="ChakraContainer" type="HBoxContainer" parent="HUDD/Control/MarginContainer/RightTopBox" unique_id=1276033731]
-layout_mode = 2
-
-[node name="ChakraLabel" type="Label" parent="HUDD/Control/MarginContainer/RightTopBox/ChakraContainer" unique_id=157647307]
-layout_mode = 2
-
-[node name="ChakraIcon" type="TextureRect" parent="HUDD/Control/MarginContainer/RightTopBox/ChakraContainer" unique_id=216684211]
-layout_mode = 2
-
-[node name="GemContainer" type="HBoxContainer" parent="HUDD/Control/MarginContainer/RightTopBox" unique_id=1112183031]
-layout_mode = 2
-
-[node name="GemLabel" type="Label" parent="HUDD/Control/MarginContainer/RightTopBox/GemContainer" unique_id=724699910]
-layout_mode = 2
-
-[node name="ChakraIcon" type="TextureRect" parent="HUDD/Control/MarginContainer/RightTopBox/GemContainer" unique_id=1513879874]
-layout_mode = 2
-
-[node name="HUD" type="CanvasLayer" parent="HUDD" unique_id=1436925085]
-visible = false
-
-[node name="control" type="Control" parent="HUDD/HUD" unique_id=167997417]
-z_index = 4
+[node name="Control" type="Control" parent="BG/HUD" unique_id=1977217986]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_top = -3.0
-offset_bottom = -3.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("3_fi7t6")
 
-[node name="conteiner" type="MarginContainer" parent="HUDD/HUD/control" unique_id=725724188]
+[node name="MarginContainer" type="MarginContainer" parent="BG/HUD/Control" unique_id=1532041914]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
 
-[node name="chakras_container" type="HBoxContainer" parent="HUDD/HUD/control/conteiner" unique_id=1588096741]
+[node name="LeftTopBoxContainer" type="HBoxContainer" parent="BG/HUD/Control" unique_id=759448293]
+layout_mode = 1
+offset_left = 33.0
+offset_top = 5.0
+offset_right = 216.0
+offset_bottom = 187.0
+
+[node name="StatsContainer" type="VBoxContainer" parent="BG/HUD/Control/LeftTopBoxContainer" unique_id=1689040626]
 layout_mode = 2
-size_flags_horizontal = 0
 
-[node name="chakras_couter" type="Label" parent="HUDD/HUD/control/conteiner/chakras_container" unique_id=1852322382]
+[node name="ChakraContainer" type="HBoxContainer" parent="BG/HUD/Control/LeftTopBoxContainer/StatsContainer" unique_id=603539434]
+layout_mode = 2
+
+[node name="ChakraFoto" type="TextureRect" parent="BG/HUD/Control/LeftTopBoxContainer/StatsContainer/ChakraContainer" unique_id=1281249025]
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
-theme_override_colors/font_color = Color(0.07058824, 0.07058824, 0.07058824, 1)
-theme_override_font_sizes/font_size = 63
+texture = ExtResource("3_fi7t6")
+
+[node name="ChakraLabel" type="Label" parent="BG/HUD/Control/LeftTopBoxContainer/StatsContainer/ChakraContainer/ChakraFoto" unique_id=1590853797]
+layout_mode = 0
+offset_left = 198.0
+offset_top = 73.0
+offset_right = 285.0
+offset_bottom = 113.0
 text = "000"
+label_settings = SubResource("LabelSettings_8imwq")
 
-[node name="score_conteiner" type="HBoxContainer" parent="HUDD/HUD/control/conteiner" unique_id=364080648]
-layout_mode = 2
-size_flags_horizontal = 8
-
-[node name="score_label" type="Label" parent="HUDD/HUD/control/conteiner/score_conteiner" unique_id=1460948019]
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 0
-theme_override_colors/font_color = Color(0.07058824, 0.07058824, 0.07058824, 1)
-theme_override_font_sizes/font_size = 63
-text = "score : "
-
-[node name="score_couter" type="Label" parent="HUDD/HUD/control/conteiner/score_conteiner" unique_id=259042430]
-layout_mode = 2
-size_flags_horizontal = 0
-size_flags_vertical = 0
-theme_override_colors/font_color = Color(0.07058824, 0.07058824, 0.07058824, 1)
-theme_override_font_sizes/font_size = 63
-text = "00000"
-
-[node name="zabuza" parent="." unique_id=1378488476 instance=ExtResource("3_82wpy")]
-position = Vector2(6719, 524)
+[node name="zabuza" parent="BG" unique_id=1378488476 instance=ExtResource("3_82wpy")]
+position = Vector2(6734, 545)
 
 [node name="AreadaMorte" type="Area2D" parent="." unique_id=742835641 groups=["morte", "player"]]
 visible = false
@@ -253,10 +197,6 @@ position = Vector2(518, 235)
 collision_layer = 8
 collision_mask = 2
 script = ExtResource("10_llxwe")
-
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="AreadaMorte" unique_id=232332639]
-position = Vector2(2896, 382)
-shape = SubResource("RectangleShape2D_86ap7")
 
 [node name="Barreiras" type="StaticBody2D" parent="." unique_id=1016794855]
 visible = false
