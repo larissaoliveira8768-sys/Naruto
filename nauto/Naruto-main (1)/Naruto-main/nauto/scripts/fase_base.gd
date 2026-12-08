@@ -5,6 +5,8 @@ extends Node2D
 @export var limite_cima := 0
 @export var limite_baixo := 648
 @export var shuriken_scene: PackedScene
+@export var tronco_scene: PackedScene
+@export var tronco_direcao := -1  # -1 esquerda, 1 direita
 
 
 func _ready() -> void:
@@ -34,3 +36,17 @@ func _on_shuriken_timer_timeout() -> void:
 		var s = shuriken_scene.instantiate()
 		s.global_position = ponto.global_position
 		add_child(s)
+
+
+func _on_tronco_timer_timeout() -> void:
+	print("timer disparou")
+	var spawn := get_node_or_null("SpawnTronco") as Marker2D
+	print("spawn: ", spawn, " | cena: ", tronco_scene)
+	if tronco_scene == null or spawn == null:
+		return
+
+	var t = tronco_scene.instantiate()
+	t.direcao = tronco_direcao
+	t.global_position = spawn.global_position
+	add_child(t)
+	print("tronco criado em: ", t.global_position)

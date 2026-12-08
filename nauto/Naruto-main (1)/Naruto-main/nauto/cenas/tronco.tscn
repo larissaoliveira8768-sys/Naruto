@@ -98,18 +98,27 @@ animations = [{
 [sub_resource type="CircleShape2D" id="CircleShape2D_0kp72"]
 radius = 30.0
 
-[node name="tronco" type="Area2D" unique_id=784088015]
-collision_layer = 0
-collision_mask = 2
+[sub_resource type="CircleShape2D" id="CircleShape2D_86ap7"]
+radius = 34.80102
+
+[node name="tronco" type="CharacterBody2D" unique_id=1356220593]
+scale = Vector2(0.3, 0.3)
+collision_layer = 16
 script = ExtResource("1_ey6qj")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=345262097]
 sprite_frames = SubResource("SpriteFrames_86ap7")
 animation = &"rolar"
-frame_progress = 0.5650777
+frame_progress = 0.6226757
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=639726264]
 shape = SubResource("CircleShape2D_0kp72")
-disabled = true
 
-[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[node name="AreaDano" type="Area2D" parent="." unique_id=919663930]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AreaDano" unique_id=1925520478]
+shape = SubResource("CircleShape2D_86ap7")
+
+[connection signal="body_entered" from="AreaDano" to="." method="_on_area_dano_body_entered"]

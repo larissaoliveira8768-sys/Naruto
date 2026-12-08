@@ -106,6 +106,7 @@ sources/0 = SubResource("TileSetAtlasSource_llxwe")
 script = ExtResource("1_vs23y")
 limite_direita = 6819
 limite_baixo = 816
+tronco_scene = ExtResource("12_5nwc7")
 
 [node name="BG" type="TextureRect" parent="." unique_id=1335814036]
 offset_left = -15.0
@@ -396,8 +397,13 @@ position = Vector2(-3888, 160)
 [node name="SpawnPoint" type="Marker2D" parent="." unique_id=59031414]
 position = Vector2(33, 383)
 
-[node name="tronco" parent="." unique_id=784088015 instance=ExtResource("12_5nwc7")]
-position = Vector2(1807, 265)
+[node name="SpawnTronco" type="Marker2D" parent="." unique_id=1557350434]
+position = Vector2(1809, 252)
+
+[node name="TroncoTimer" type="Timer" parent="." unique_id=1661033764]
+wait_time = 3.0
+autostart = true
 
 [connection signal="body_entered" from="AreadaMorte" to="AreadaMorte" method="_on_body_entered"]
 [connection signal="body_entered" from="portal" to="portal" method="_on_body_entered"]
+[connection signal="timeout" from="TroncoTimer" to="." method="_on_tronco_timer_timeout"]
