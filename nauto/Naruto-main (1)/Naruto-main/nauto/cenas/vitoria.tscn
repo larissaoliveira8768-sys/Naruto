@@ -1,9 +1,8 @@
 [gd_scene format=3 uid="uid://jf6ecih5sisl"]
 
 [ext_resource type="Script" uid="uid://dygt7d3gonci5" path="res://cenas/vitoria.gd" id="1_hlhhl"]
-[ext_resource type="Texture2D" uid="uid://doquih6sxq35k" path="res://BackGround/orange.png" id="2_cjyot"]
-
-[sub_resource type="SystemFont" id="SystemFont_lf4dd"]
+[ext_resource type="Script" uid="uid://20oxxqo8kgog" path="res://scripts/v_box_container.gd" id="2_lf4dd"]
+[ext_resource type="FontFile" uid="uid://cpnk32gslu83e" path="res://njnaruto.ttf" id="3_vwmiw"]
 
 [node name="Vitoria" type="Control" unique_id=891084479]
 layout_mode = 3
@@ -18,53 +17,51 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_hlhhl")
 
-[node name="TextureRect" type="TextureRect" parent="." unique_id=644510446]
+[node name="fundo" type="VideoStreamPlayer" parent="." unique_id=1530385978]
 layout_mode = 1
-anchors_preset = -1
+anchors_preset = 15
 anchor_right = 1.0
-anchor_bottom = 0.98800004
-offset_left = -7.0
-offset_top = -15.0
-offset_right = 5.0
-offset_bottom = 2.776001
-texture = ExtResource("2_cjyot")
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=301383055]
-layout_mode = 0
-offset_left = 328.0
-offset_top = 343.0
-offset_right = 813.0
-offset_bottom = 481.0
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=600064968]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -4.0
+offset_top = -10.0
+offset_right = 4.0
+offset_bottom = 10.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_lf4dd")
+button_font = ExtResource("3_vwmiw")
+glow_color = Color(0.8862745, 0.4117647, 0.015686275, 0.9764706)
 
-[node name="reniciar" type="Button" parent="VBoxContainer" unique_id=1821127758]
+[node name="Reiniciar" type="Button" parent="VBoxContainer" unique_id=1256898246]
 layout_mode = 2
-theme_override_font_sizes/font_size = 40
-text = "reiniciar
-"
+text = "Reiniciar"
 
-[node name="Sair" type="Button" parent="VBoxContainer" unique_id=1005872263]
+[node name="Sair2" type="Button" parent="VBoxContainer" unique_id=1971109424]
 layout_mode = 2
-theme_override_fonts/font = SubResource("SystemFont_lf4dd")
-theme_override_font_sizes/font_size = 40
 text = "Sair"
 
-[node name="Titulo" type="Label" parent="." unique_id=1201441681]
+[node name="titulo" type="Label" parent="." unique_id=2061281955]
+custom_minimum_size = Vector2(100, 130)
 layout_mode = 1
-anchors_preset = 5
-anchor_left = 0.5
-anchor_right = 0.5
-offset_left = -341.0
-offset_top = 123.0
-offset_right = 362.0
-offset_bottom = 260.0
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = -2.0
+offset_top = 64.0
+offset_right = -2.0
+offset_bottom = 194.0
 grow_horizontal = 2
-theme_override_font_sizes/font_size = 100
-text = "VOCÊ VENCEU!"
-
-[node name="Titulo2" type="Label" parent="." unique_id=1342432153]
-layout_mode = 0
-offset_left = 456.0
-offset_top = 266.0
-offset_right = 646.0
-offset_bottom = 289.0
-text = "Sua jornada foi incrível!"
+theme_override_colors/font_color = Color(0.8830825, 0.5899178, 0.0001832819, 1)
+theme_override_fonts/font = ExtResource("3_vwmiw")
+theme_override_font_sizes/font_size = 150
+text = "VOCE VENCEU!"
+horizontal_alignment = 1
