@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://d4jx2m23s7v13"]
+
+[ext_resource type="AudioStream" uid="uid://dilxmq7y1ahyx" path="res://Autoload2/Linkin_Park_-_Numb_Live_(mp3.pm).mp3" id="1_qapkf"]
+
+[node name="Audio" type="Node2D" unique_id=1110236160]
+
+[node name="Musica" type="AudioStreamPlayer2D" parent="." unique_id=377068560]
+stream = ExtResource("1_qapkf")
+volume_db = -10.0
+autoplay = true
