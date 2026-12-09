@@ -1,6 +1,8 @@
 extends Control
 
 func _ready() -> void:
+	Globals.morrendo = false
+
 	$VBoxContainer/inicio.pressed.connect(_on_inicio_pressed)
 	$VBoxContainer/reiniciar.pressed.connect(_on_reiniciar_pressed)
 	$VBoxContainer/SAIR.pressed.connect(_on_sair_pressed)

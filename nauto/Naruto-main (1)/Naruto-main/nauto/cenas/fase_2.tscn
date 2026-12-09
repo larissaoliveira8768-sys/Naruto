@@ -12,6 +12,8 @@
 [ext_resource type="Script" uid="uid://cvjic1vd0uexq" path="res://cenas/hud1.gd" id="10_j03sm"]
 [ext_resource type="Texture2D" uid="uid://bsfgwu03rbq01" path="res://imagens/chacra.png" id="11_hpvwo"]
 [ext_resource type="FontFile" uid="uid://cpnk32gslu83e" path="res://njnaruto.ttf" id="12_186lg"]
+[ext_resource type="PackedScene" uid="uid://d38iduldm8ndu" path="res://cenas/inimigo_2.tscn" id="13_hpvwo"]
+[ext_resource type="PackedScene" uid="uid://cex5ckxe5q03j" path="res://cenas/tronco.tscn" id="14_186lg"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_xrivr"]
 radius = 24.0
@@ -268,6 +270,12 @@ offset_right = 285.0
 offset_bottom = 113.0
 text = "000"
 label_settings = SubResource("LabelSettings_1qxj5")
+
+[node name="inimigo2" parent="." unique_id=234086466 instance=ExtResource("13_hpvwo")]
+position = Vector2(3021, 415)
+
+[node name="tronco" parent="." unique_id=1356220593 instance=ExtResource("14_186lg")]
+position = Vector2(1619, 507)
 
 [connection signal="body_entered" from="AreadaMorte" to="AreadaMorte" method="_on_body_entered"]
 [connection signal="timeout" from="ShurikenTimer" to="." method="_on_shuriken_timer_timeout"]

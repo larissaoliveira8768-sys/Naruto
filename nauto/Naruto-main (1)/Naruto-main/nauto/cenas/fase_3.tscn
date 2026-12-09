@@ -11,6 +11,9 @@
 [ext_resource type="Script" uid="uid://cvjic1vd0uexq" path="res://cenas/hud1.gd" id="9_0qjyj"]
 [ext_resource type="Texture2D" uid="uid://bsfgwu03rbq01" path="res://imagens/chacra.png" id="10_tahew"]
 [ext_resource type="FontFile" uid="uid://cpnk32gslu83e" path="res://njnaruto.ttf" id="11_qyyq5"]
+[ext_resource type="PackedScene" uid="uid://gfavvbjjmi8d" path="res://cenas/zabuza.tscn" id="12_tahew"]
+[ext_resource type="PackedScene" uid="uid://cex5ckxe5q03j" path="res://cenas/tronco.tscn" id="13_jexfb"]
+[ext_resource type="PackedScene" uid="uid://c1fmuyewekumw" path="res://cenas/shuriken.tscn" id="14_l5ytd"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_xrivr"]
 radius = 36.0
@@ -272,5 +275,14 @@ offset_right = 285.0
 offset_bottom = 113.0
 text = "000"
 label_settings = SubResource("LabelSettings_jexfb")
+
+[node name="zabuza" parent="." unique_id=1378488476 instance=ExtResource("12_tahew")]
+position = Vector2(850, 281)
+
+[node name="tronco" parent="." unique_id=1356220593 instance=ExtResource("13_jexfb")]
+position = Vector2(3078, 487)
+
+[node name="shuriken" parent="." unique_id=315948946 instance=ExtResource("14_l5ytd")]
+position = Vector2(2259, 337)
 
 [connection signal="body_entered" from="AreadaMorte" to="AreadaMorte" method="_on_body_entered"]

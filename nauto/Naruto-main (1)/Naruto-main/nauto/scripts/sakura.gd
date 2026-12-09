@@ -104,12 +104,16 @@ func move():
 
 
 func _on_hitbox_area_entered(area: Area2D) -> void:
+	var alvo: Node = area.get_parent()
+	if not alvo.has_method("take_damage"):
+		return
+
 	if velocity.y > 0:
-		area.get_parent().take_damage()
+		alvo.take_damage()
 	else:
 		if status != PlayerState.dead:
 			go_to_dead_state()
-		
+	
 func _on_reload_timer_timeout() -> void:
 	Globals.morrer()
 

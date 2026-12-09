@@ -12,7 +12,7 @@ enum ZabuzaState {
 const SPEED = 100.0
 const JUMP_VELOCITY = -400.0
 
-var status = ZabuzaState
+var status : ZabuzaState
 var direction = 1
 
 func _ready() -> void:
