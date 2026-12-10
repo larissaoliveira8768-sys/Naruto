@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://ci4tpjur63fhn" path="res://scripts/areada_morte.gd" id="3_oy7ih"]
 [ext_resource type="Texture2D" uid="uid://bocidh187rcwu" path="res://imagens/plataformas/popo.png" id="3_yfsv5"]
 [ext_resource type="Texture2D" uid="uid://i3j8qkrpau02" path="res://imagens/plataformas/eplataforma (1)/07_neve.png" id="4_n581l"]
+[ext_resource type="Script" uid="uid://blk5hgvrqvd47" path="res://scripts/portal.gd" id="4_vibgr"]
 [ext_resource type="PackedScene" uid="uid://jso8mu0k48t0" path="res://prefab/chakra.tscn" id="5_n581l"]
 [ext_resource type="Script" uid="uid://cvjic1vd0uexq" path="res://cenas/hud1.gd" id="7_ibjus"]
 [ext_resource type="Texture2D" uid="uid://bsfgwu03rbq01" path="res://imagens/chacra.png" id="8_b2hwk"]
@@ -38,25 +39,37 @@ texture = ExtResource("4_n581l")
 0:1/0 = 0
 0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 5:1/0 = 0
 5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 0:2/0 = 0
 0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 4:2/0 = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 5:2/0 = 0
 5:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 0:3/0 = 0
 0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 1:3/0 = 0
+1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 2:3/0 = 0
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 3:3/0 = 0
+3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 4:3/0 = 0
+4:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 5:3/0 = 0
 5:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 0:4/0 = 0
@@ -130,7 +143,7 @@ metadata/_edit_lock_ = true
 [node name="AreadaMorte" type="Area2D" parent="." unique_id=1086648674 groups=["morte", "player"]]
 position = Vector2(3, 66)
 collision_layer = 8
-collision_mask = 3
+collision_mask = 2
 script = ExtResource("3_oy7ih")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AreadaMorte" unique_id=959172866]
@@ -150,13 +163,16 @@ position = Vector2(2153, -299)
 shape = SubResource("RectangleShape2D_8imwq")
 metadata/_edit_lock_ = true
 
-[node name="Portal" type="Area2D" parent="." unique_id=1800283764]
+[node name="portal" type="Area2D" parent="." unique_id=1800283764]
+collision_mask = 2
+script = ExtResource("4_vibgr")
+proxima_fase = "uid://jf6ecih5sisl"
 
-[node name="Sprite2D" type="Sprite2D" parent="Portal" unique_id=556050062]
+[node name="Sprite2D" type="Sprite2D" parent="portal" unique_id=556050062]
 position = Vector2(4165, 373)
 texture = ExtResource("3_yfsv5")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Portal" unique_id=151933124]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="portal" unique_id=151933124]
 position = Vector2(4188, 363)
 shape = SubResource("CapsuleShape2D_nsr7o")
 
@@ -186,7 +202,7 @@ position = Vector2(1061, 429)
 position = Vector2(1480, 458)
 
 [node name="Chakra6" parent="chakra" unique_id=1901318694 instance=ExtResource("5_n581l")]
-position = Vector2(1657, 520)
+position = Vector2(1661, 428)
 
 [node name="Chakra7" parent="chakra" unique_id=1792809076 instance=ExtResource("5_n581l")]
 position = Vector2(1840, 452)
@@ -273,3 +289,4 @@ label_settings = SubResource("LabelSettings_j42kt")
 position = Vector2(1165, 443)
 
 [connection signal="body_entered" from="AreadaMorte" to="AreadaMorte" method="_on_body_entered"]
+[connection signal="body_entered" from="portal" to="portal" method="_on_body_entered"]

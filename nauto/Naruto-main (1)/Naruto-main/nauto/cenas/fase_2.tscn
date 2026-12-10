@@ -148,6 +148,7 @@ move_speed = 10.0
 move_horizontal = false
 
 [node name="portal" type="Area2D" parent="." unique_id=1821344438]
+collision_mask = 2
 script = ExtResource("5_fpkrg")
 proxima_fase = "uid://ddeg0x833rtth"
 
@@ -157,13 +158,12 @@ scale = Vector2(0.96363634, 0.95977014)
 texture = ExtResource("6_jgmlh")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="portal" unique_id=587099766]
-visible = false
 position = Vector2(4186, 51)
 shape = SubResource("CapsuleShape2D_xrivr")
 
 [node name="AreadaMorte" type="Area2D" parent="." unique_id=1468788289 groups=["morte", "player"]]
 collision_layer = 8
-collision_mask = 3
+collision_mask = 2
 script = ExtResource("7_jgmlh")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AreadaMorte" unique_id=172715852]
@@ -277,5 +277,6 @@ position = Vector2(3021, 415)
 [node name="tronco" parent="." unique_id=1356220593 instance=ExtResource("14_186lg")]
 position = Vector2(1619, 507)
 
+[connection signal="body_entered" from="portal" to="portal" method="_on_body_entered"]
 [connection signal="body_entered" from="AreadaMorte" to="AreadaMorte" method="_on_body_entered"]
 [connection signal="timeout" from="ShurikenTimer" to="." method="_on_shuriken_timer_timeout"]
